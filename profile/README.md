@@ -89,7 +89,9 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/" >🔗</a> **[Spaceflight Now]** Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station
 - <a href="https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network
+- <a href="https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/" >🔗</a> **[Spaceflight Now]** Rocket Lab Electron launch marks new record for small-lift rocket
 - <a href="https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/" >🔗</a> **[European Spaceflight]** HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/" >🔗</a> **[NASA]** APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph
 - <a href="https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/" >🔗</a> **[SpaceNews]** Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates
@@ -97,8 +99,6 @@ into *an Unknown
 - <a href="https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/" >🔗</a> **[NASASpaceflight]** Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut
 - <a href="https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/" >🔗</a> **[European Spaceflight]** Hundreds of ArianeGroup Workers Strike in Bremen
 - <a href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/" >🔗</a> **[NASA]** NASA’s NG-25 Mission to Launch Pioneering Space Crops Research
-- <a href="https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/" >🔗</a> **[NASA]** APOD: 2026 November 27 – The Moon Watchers
-- <a href="https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/" >🔗</a> **[NASA]** Shivelyuch Socked In
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261128T193050">2026-11-28 19:30:50 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261128T200128">2026-11-28 20:01:28 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
