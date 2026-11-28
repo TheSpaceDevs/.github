@@ -89,6 +89,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/" >🔗</a> **[NASASpaceflight]** Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission
 - <a href="https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/" >🔗</a> **[Spaceflight Now]** Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station
 - <a href="https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network
 - <a href="https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/" >🔗</a> **[Spaceflight Now]** Rocket Lab Electron launch marks new record for small-lift rocket
@@ -98,7 +99,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/" >🔗</a> **[NASA]** Artemis III Astronaut Andre Douglas Visits VAB
 - <a href="https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/" >🔗</a> **[NASASpaceflight]** Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut
 - <a href="https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/" >🔗</a> **[European Spaceflight]** Hundreds of ArianeGroup Workers Strike in Bremen
-- <a href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/" >🔗</a> **[NASA]** NASA’s NG-25 Mission to Launch Pioneering Space Crops Research
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261128T213050">2026-11-28 21:30:50 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261128T220100">2026-11-28 22:01:00 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
