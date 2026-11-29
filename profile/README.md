@@ -87,6 +87,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/" >🔗</a> **[NASA]** NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy November 29-December 5, 2026
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/" >🔗</a> **[NASA]** APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud
 - <a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/" >🔗</a> **[NASASpaceflight]** Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission
@@ -96,7 +97,6 @@ into *a Low Earth Orbit
 - <a href="https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/" >🔗</a> **[European Spaceflight]** HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/" >🔗</a> **[NASA]** APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph
 - <a href="https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/" >🔗</a> **[SpaceNews]** Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates
-- <a href="https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/" >🔗</a> **[NASA]** Artemis III Astronaut Andre Douglas Visits VAB
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261129T203101">2026-11-29 20:31:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261129T210111">2026-11-29 21:01:11 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
