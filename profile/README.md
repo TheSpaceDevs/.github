@@ -86,6 +86,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" >🔗</a> **[NASASpaceflight]** Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy
 - <a href="https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/" >🔗</a> **[European Spaceflight]** Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/" >🔗</a> **[NASA]** APOD: 2026 November 30 – Supermoon Before Star Cluster
 - <a href="https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/" >🔗</a> **[NASA]** Alpenglow Bathes Himalayas in Gold
@@ -95,7 +96,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/" >🔗</a> **[NASA]** APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud
 - <a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/" >🔗</a> **[NASASpaceflight]** Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission
 - <a href="https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/" >🔗</a> **[Spaceflight Now]** Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station
-- <a href="https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network
 
 
 ### Launch-related News 🚀
@@ -104,7 +104,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261130T130126">2026-11-30 13:01:26 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261130T133052">2026-11-30 13:30:52 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
