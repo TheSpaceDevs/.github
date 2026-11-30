@@ -87,6 +87,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week
 - <a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/" >🔗</a> **[NASA]** Hubble Studies Galaxy Similar to Milky Way
 - <a href="https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/" >🔗</a> **[SpaceNews]** OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.
 - <a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" >🔗</a> **[NASASpaceflight]** Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy
@@ -96,7 +97,6 @@ into *an Unknown
 - <a href="https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/" >🔗</a> **[SpacePolicyOnline.com]** Pakistan’s First Astronaut Returns to Earth on Shenzhou-23
 - <a href="https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/" >🔗</a> **[NASA]** NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy November 29-December 5, 2026
-- <a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/" >🔗</a> **[NASA]** APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud
 
 
 ### Launch-related News 🚀
@@ -105,7 +105,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261130T213056">2026-11-30 21:30:56 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261130T220114">2026-11-30 22:01:14 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
