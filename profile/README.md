@@ -86,6 +86,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/" >🔗</a> **[NASA]** Hubble Studies Galaxy Similar to Milky Way
 - <a href="https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/" >🔗</a> **[SpaceNews]** OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.
 - <a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" >🔗</a> **[NASASpaceflight]** Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy
 - <a href="https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/" >🔗</a> **[European Spaceflight]** Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket
@@ -95,7 +96,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/" >🔗</a> **[NASA]** NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy November 29-December 5, 2026
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/" >🔗</a> **[NASA]** APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud
-- <a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/" >🔗</a> **[NASASpaceflight]** Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission
 
 
 ### Launch-related News 🚀
@@ -104,7 +104,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261130T163104">2026-11-30 16:31:04 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261130T170110">2026-11-30 17:01:10 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
