@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/" >🔗</a> **[NASA]** What’s Up: December 2026 Skywatching Tips from NASA
 - <a href="https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/" >🔗</a> **[NASA]** Hubble Spots Sea of Stars
 - <a href="https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/" >🔗</a> **[Spaceflight Now]** Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket
 - <a href="https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/" >🔗</a> **[SpaceNews]** What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" >🔗</a> **[NASA]** APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact
 - <a href="https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/" >🔗</a> **[NASA]** Nor’easter Churns Atlantic Waters
 - <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week
-- <a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/" >🔗</a> **[NASA]** Hubble Studies Galaxy Similar to Milky Way
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261201T180228">2026-12-01 18:02:28 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261201T183904">2026-12-01 18:39:04 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
