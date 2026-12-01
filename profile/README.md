@@ -90,16 +90,16 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/" >🔗</a> **[NASA]** Hubble Spots Sea of Stars
+- <a href="https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/" >🔗</a> **[Spaceflight Now]** Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket
+- <a href="https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/" >🔗</a> **[SpaceNews]** What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists
+- <a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/" >🔗</a> **[NASASpaceflight]** Starship V3 build and test timelines point toward rapid cadence
 - <a href="https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/" >🔗</a> **[European Spaceflight]** Swedish MPs Want to Send Astronaut to the Moon by 2036
 - <a href="https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/" >🔗</a> **[SpaceNews]** Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" >🔗</a> **[NASA]** APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact
 - <a href="https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/" >🔗</a> **[NASA]** Nor’easter Churns Atlantic Waters
 - <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week
 - <a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/" >🔗</a> **[NASA]** Hubble Studies Galaxy Similar to Milky Way
-- <a href="https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/" >🔗</a> **[SpaceNews]** OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.
-- <a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" >🔗</a> **[NASASpaceflight]** Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy
-- <a href="https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/" >🔗</a> **[European Spaceflight]** Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket
-- <a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/" >🔗</a> **[NASA]** APOD: 2026 November 30 – Supermoon Before Star Cluster
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261201T160139">2026-12-01 16:01:39 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261201T163615">2026-12-01 16:36:15 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
