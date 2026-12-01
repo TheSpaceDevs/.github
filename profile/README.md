@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/" >🔗</a> **[SpaceNews]** Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" >🔗</a> **[NASA]** APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact
 - <a href="https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/" >🔗</a> **[NASA]** Nor’easter Churns Atlantic Waters
 - <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/" >🔗</a> **[European Spaceflight]** Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket
 - <a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/" >🔗</a> **[NASA]** APOD: 2026 November 30 – Supermoon Before Star Cluster
 - <a href="https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/" >🔗</a> **[NASA]** Alpenglow Bathes Himalayas in Gold
-- <a href="https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/" >🔗</a> **[SpacePolicyOnline.com]** Pakistan’s First Astronaut Returns to Earth on Shenzhou-23
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261201T110131">2026-12-01 11:01:31 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261201T113425">2026-12-01 11:34:25 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
