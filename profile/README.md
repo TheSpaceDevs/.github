@@ -92,6 +92,8 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/" >🔗</a> **[NASASpaceflight]** Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals
+- <a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/" >🔗</a> **[NASASpaceflight]** Latitude advances Zephyr second stage from factory to test stand
 - <a href="https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
 - <a href="https://www.nasa.gov/image-article/approach-above-africa/" >🔗</a> **[NASA]** Approach Above Africa
@@ -100,8 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/" >🔗</a> **[European Spaceflight]** Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria
 - <a href="https://spacenews.com/basalt-space-why-were-here/" >🔗</a> **[SpaceNews]** Basalt Space: Why we’re here.
 - <a href="https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/" >🔗</a> **[Space Scout]** BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/" >🔗</a> **[NASA]** APOD: 2026 December 2 – The Curious Case of Abell 35
-- <a href="https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/" >🔗</a> **[NASA]** Shades of Autumn and Winter in Japan
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T220127">2026-12-02 22:01:27 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T223318">2026-12-02 22:33:18 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
