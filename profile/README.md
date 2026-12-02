@@ -106,11 +106,12 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 ### Launch-related News 🚀
 
+- <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week
 
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T130245">2026-12-02 13:02:45 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T133620">2026-12-02 13:36:20 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
