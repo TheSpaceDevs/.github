@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/" >🔗</a> **[SpaceNews]** Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
 - <a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" >🔗</a> **[NASA]** NASA Launches Foundation Model to Support Medical Research
 - <a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/" >🔗</a> **[NASA]** What’s Up: December 2026 Skywatching Tips from NASA
 - <a href="https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/" >🔗</a> **[NASA]** Hubble Spots Sea of Stars
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/" >🔗</a> **[European Spaceflight]** Swedish MPs Want to Send Astronaut to the Moon by 2036
 - <a href="https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/" >🔗</a> **[SpaceNews]** Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" >🔗</a> **[NASA]** APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact
-- <a href="https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/" >🔗</a> **[NASA]** Nor’easter Churns Atlantic Waters
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T040153">2026-12-02 04:01:53 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T043823">2026-12-02 04:38:23 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
