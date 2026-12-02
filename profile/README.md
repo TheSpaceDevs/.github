@@ -92,6 +92,8 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/basalt-space-why-were-here/" >🔗</a> **[SpaceNews]** Basalt Space: Why we’re here.
+- <a href="https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/" >🔗</a> **[Space Scout]** BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/" >🔗</a> **[NASA]** APOD: 2026 December 2 – The Curious Case of Abell 35
 - <a href="https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/" >🔗</a> **[NASA]** Shades of Autumn and Winter in Japan
 - <a href="https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/" >🔗</a> **[SpaceNews]** Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
@@ -100,8 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/" >🔗</a> **[NASA]** Hubble Spots Sea of Stars
 - <a href="https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/" >🔗</a> **[Spaceflight Now]** Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket
 - <a href="https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/" >🔗</a> **[SpaceNews]** What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists
-- <a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/" >🔗</a> **[NASASpaceflight]** Starship V3 build and test timelines point toward rapid cadence
-- <a href="https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/" >🔗</a> **[European Spaceflight]** Swedish MPs Want to Send Astronaut to the Moon by 2036
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T140128">2026-12-02 14:01:28 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T143709">2026-12-02 14:37:09 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
