@@ -92,6 +92,9 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/approach-above-africa/" >🔗</a> **[NASA]** Approach Above Africa
+- <a href="https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/" >🔗</a> **[NASA]** NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
+- <a href="https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/" >🔗</a> **[NASA]** NASA Town Hall Schedule at AGU Fall Meeting
 - <a href="https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/" >🔗</a> **[European Spaceflight]** Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria
 - <a href="https://spacenews.com/basalt-space-why-were-here/" >🔗</a> **[SpaceNews]** Basalt Space: Why we’re here.
 - <a href="https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/" >🔗</a> **[Space Scout]** BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn
@@ -99,9 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/" >🔗</a> **[NASA]** Shades of Autumn and Winter in Japan
 - <a href="https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/" >🔗</a> **[SpaceNews]** Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
 - <a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" >🔗</a> **[NASA]** NASA Launches Foundation Model to Support Medical Research
-- <a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/" >🔗</a> **[NASA]** What’s Up: December 2026 Skywatching Tips from NASA
-- <a href="https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/" >🔗</a> **[NASA]** Hubble Spots Sea of Stars
-- <a href="https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/" >🔗</a> **[Spaceflight Now]** Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T180231">2026-12-02 18:02:31 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261202T184030">2026-12-02 18:40:30 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
