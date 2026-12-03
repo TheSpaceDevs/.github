@@ -92,6 +92,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/astronaut-installs-irosa/" >🔗</a> **[NASA]** Astronaut Installs IROSA
 - <a href="https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/" >🔗</a> **[European Spaceflight]** European Crew Launch Capability Could Require Second Ariane 6 Launch Pad
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5077-5083: Investigating the Layers
@@ -101,7 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/" >🔗</a> **[NASASpaceflight]** Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals
 - <a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/" >🔗</a> **[NASASpaceflight]** Latitude advances Zephyr second stage from factory to test stand
 - <a href="https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
-- <a href="https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T160134">2026-12-03 16:01:34 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T163806">2026-12-03 16:38:06 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
