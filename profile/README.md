@@ -92,6 +92,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/" >🔗</a> **[SpaceNews]** Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy
 - <a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/" >🔗</a> **[NASASpaceflight]** Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals
 - <a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/" >🔗</a> **[NASASpaceflight]** Latitude advances Zephyr second stage from factory to test stand
 - <a href="https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
@@ -101,7 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/" >🔗</a> **[NASA]** NASA Town Hall Schedule at AGU Fall Meeting
 - <a href="https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/" >🔗</a> **[European Spaceflight]** Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria
 - <a href="https://spacenews.com/basalt-space-why-were-here/" >🔗</a> **[SpaceNews]** Basalt Space: Why we’re here.
-- <a href="https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/" >🔗</a> **[Space Scout]** BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T020458">2026-12-03 02:04:58 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T024102">2026-12-03 02:41:02 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
