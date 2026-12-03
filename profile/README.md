@@ -92,6 +92,8 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/" >🔗</a> **[SpaceNews]** Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
+- <a href="https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/" >🔗</a> **[NASA]** First Portion of NASA Hybrid Jet Engine Project Yields Successes
 - <a href="https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/" >🔗</a> **[NASA]** I Am Artemis: Patricia Ortiz
 - <a href="https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/" >🔗</a> **[SpaceNews]** The threats to space and the space industry in 2027
 - <a href="https://www.nasa.gov/image-article/astronaut-installs-irosa/" >🔗</a> **[NASA]** Astronaut Installs IROSA
@@ -100,8 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5077-5083: Investigating the Layers
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/" >🔗</a> **[NASA]** APOD: 2026 December 3 – The Dragon’s Egg
 - <a href="https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/" >🔗</a> **[NASA]** America’s First Homestead Claim
-- <a href="https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/" >🔗</a> **[SpaceNews]** Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy
-- <a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/" >🔗</a> **[NASASpaceflight]** Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T180139">2026-12-03 18:01:39 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T183937">2026-12-03 18:39:37 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
