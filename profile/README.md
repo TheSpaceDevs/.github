@@ -92,6 +92,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/" >🔗</a> **[NASA]** Pixels & Parcels – Managing New Mexico’s Water with Landsat
 - <a href="https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/" >🔗</a> **[SpaceNews]** Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
 - <a href="https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/" >🔗</a> **[NASA]** First Portion of NASA Hybrid Jet Engine Project Yields Successes
 - <a href="https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/" >🔗</a> **[NASA]** I Am Artemis: Patricia Ortiz
@@ -101,7 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5077-5083: Investigating the Layers
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/" >🔗</a> **[NASA]** APOD: 2026 December 3 – The Dragon’s Egg
-- <a href="https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/" >🔗</a> **[NASA]** America’s First Homestead Claim
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T193138">2026-12-03 19:31:38 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T200141">2026-12-03 20:01:41 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
