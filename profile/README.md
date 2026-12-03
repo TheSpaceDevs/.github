@@ -92,6 +92,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5077-5083: Investigating the Layers
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/" >🔗</a> **[NASA]** APOD: 2026 December 3 – The Dragon’s Egg
 - <a href="https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/" >🔗</a> **[NASA]** America’s First Homestead Claim
@@ -101,7 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/" >🔗</a> **[NASA]** Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
 - <a href="https://www.nasa.gov/image-article/approach-above-africa/" >🔗</a> **[NASA]** Approach Above Africa
-- <a href="https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/" >🔗</a> **[NASA]** NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T090145">2026-12-03 09:01:45 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T093747">2026-12-03 09:37:47 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
