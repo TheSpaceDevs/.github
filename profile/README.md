@@ -92,6 +92,8 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/" >🔗</a> **[NASA]** APOD: 2026 December 4 – Northern Mercury from BepiColombo
+- <a href="https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/" >🔗</a> **[NASA]** Major Storm Soaks Southern California
 - <a href="https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/" >🔗</a> **[Spaceflight Now]** SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral
 - <a href="https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/" >🔗</a> **[SpacePolicyOnline.com]** Lori Glaze, NASA’s Head of Human Spaceflight, To Retire
 - <a href="https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/" >🔗</a> **[NASA]** NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
@@ -100,8 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/" >🔗</a> **[SpaceNews]** Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
 - <a href="https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/" >🔗</a> **[NASA]** First Portion of NASA Hybrid Jet Engine Project Yields Successes
 - <a href="https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/" >🔗</a> **[NASA]** I Am Artemis: Patricia Ortiz
-- <a href="https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/" >🔗</a> **[SpaceNews]** The threats to space and the space industry in 2027
-- <a href="https://www.nasa.gov/image-article/astronaut-installs-irosa/" >🔗</a> **[NASA]** Astronaut Installs IROSA
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261204T053048">2026-12-04 05:30:48 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261204T060244">2026-12-04 06:02:44 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
