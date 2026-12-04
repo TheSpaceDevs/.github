@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/" >🔗</a> **[NASA]** Artemis III Crew Inspects Orion
 - <a href="https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/" >🔗</a> **[NASA]** NASA, Italy to Provide Update on Moon Base Plans
 - <a href="https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/" >🔗</a> **[European Spaceflight]** Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract
 - <a href="https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/" >🔗</a> **[NASA]** NASA Volunteers Tracked Artemis II, Could Help Future Missions
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/" >🔗</a> **[SpacePolicyOnline.com]** Lori Glaze, NASA’s Head of Human Spaceflight, To Retire
 - <a href="https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/" >🔗</a> **[NASA]** NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
 - <a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/" >🔗</a> **[NASASpaceflight]** Europa Clipper completes flyby of Earth on way to Jupiter system
-- <a href="https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/" >🔗</a> **[NASA]** Pixels & Parcels – Managing New Mexico’s Water with Landsat
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261204T173107">2026-12-04 17:31:07 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261204T180215">2026-12-04 18:02:15 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
