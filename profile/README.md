@@ -92,6 +92,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/" >🔗</a> **[SpacePolicyOnline.com]** Lori Glaze, NASA’s Head of Human Spaceflight, To Retire
 - <a href="https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/" >🔗</a> **[NASA]** NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
 - <a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/" >🔗</a> **[NASASpaceflight]** Europa Clipper completes flyby of Earth on way to Jupiter system
 - <a href="https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/" >🔗</a> **[NASA]** Pixels & Parcels – Managing New Mexico’s Water with Landsat
@@ -101,7 +102,6 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 - <a href="https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/" >🔗</a> **[SpaceNews]** The threats to space and the space industry in 2027
 - <a href="https://www.nasa.gov/image-article/astronaut-installs-irosa/" >🔗</a> **[NASA]** Astronaut Installs IROSA
 - <a href="https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/" >🔗</a> **[European Spaceflight]** European Crew Launch Capability Could Require Second Ariane 6 Launch Pad
-- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ Also on board this mission are 2 satellites from ICEYE and PECCY.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261203T233125">2026-12-03 23:31:25 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261204T000425">2026-12-04 00:04:25 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
