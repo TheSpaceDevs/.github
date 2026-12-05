@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/" >🔗</a> **[NASA]** Sols 5091-5096: The Little Camera That Could
 - <a href="https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/" >🔗</a> **[Spaceflight Now]** SpaceX launches Canadian radar-imaging satellites from Cape Canaveral
 - <a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/" >🔗</a> **[NASASpaceflight]** Ship 43 set for static fire as Booster 24 preps for KSC
 - <a href="https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/" >🔗</a> **[NASA]** Artemis III Crew Inspects Orion
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/" >🔗</a> **[NASA]** APOD: 2026 December 4 – Northern Mercury from BepiColombo
 - <a href="https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/" >🔗</a> **[NASA]** Major Storm Soaks Southern California
 - <a href="https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/" >🔗</a> **[Spaceflight Now]** SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral
-- <a href="https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/" >🔗</a> **[SpacePolicyOnline.com]** Lori Glaze, NASA’s Head of Human Spaceflight, To Retire
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261205T000418">2026-12-05 00:04:18 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261205T004422">2026-12-05 00:44:22 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
