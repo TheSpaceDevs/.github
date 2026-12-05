@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/" >🔗</a> **[NASASpaceflight]** Blue Origin fires up first New Glenn GS2 on historic B-2 stand
 - <a href="https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/" >🔗</a> **[SpacePolicyOnline.com]** National Academies: NASA Goddard Needs A Vision, Trust Restored
 - <a href="https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/" >🔗</a> **[NASA]** Sols 5091-5096: The Little Camera That Could
 - <a href="https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/" >🔗</a> **[Spaceflight Now]** SpaceX launches Canadian radar-imaging satellites from Cape Canaveral
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/" >🔗</a> **[European Spaceflight]** Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract
 - <a href="https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/" >🔗</a> **[NASA]** NASA Volunteers Tracked Artemis II, Could Help Future Missions
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/" >🔗</a> **[NASA]** APOD: 2026 December 4 – Northern Mercury from BepiColombo
-- <a href="https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/" >🔗</a> **[NASA]** Major Storm Soaks Southern California
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261205T043046">2026-12-05 04:30:46 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261205T050123">2026-12-05 05:01:23 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
