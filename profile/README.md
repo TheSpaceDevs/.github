@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/" >🔗</a> **[European Spaceflight]** ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects
 - <a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/" >🔗</a> **[NASA]** APOD: 2026 December 5 – MESSENGER’s First Day
 - <a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/" >🔗</a> **[NASASpaceflight]** Blue Origin fires up first New Glenn GS2 on historic B-2 stand
 - <a href="https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/" >🔗</a> **[SpacePolicyOnline.com]** National Academies: NASA Goddard Needs A Vision, Trust Restored
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/" >🔗</a> **[NASA]** Artemis III Crew Inspects Orion
 - <a href="https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/" >🔗</a> **[NASA]** NASA, Italy to Provide Update on Moon Base Plans
 - <a href="https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/" >🔗</a> **[European Spaceflight]** Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract
-- <a href="https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/" >🔗</a> **[NASA]** NASA Volunteers Tracked Artemis II, Could Help Future Missions
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261205T060238">2026-12-05 06:02:38 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261205T063620">2026-12-05 06:36:20 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
