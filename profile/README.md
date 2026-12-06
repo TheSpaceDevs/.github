@@ -90,6 +90,7 @@ into *a Polar Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 6-12, 2026
 - <a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/" >🔗</a> **[European Spaceflight]** Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/" >🔗</a> **[NASA]** APOD: 2026 December 6: Parker: Sounds of the Solar Wind
 - <a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO
@@ -99,7 +100,6 @@ into *a Polar Orbit
 - <a href="https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/" >🔗</a> **[SpacePolicyOnline.com]** National Academies: NASA Goddard Needs A Vision, Trust Restored
 - <a href="https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/" >🔗</a> **[NASA]** Sols 5091-5096: The Little Camera That Could
 - <a href="https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/" >🔗</a> **[Spaceflight Now]** SpaceX launches Canadian radar-imaging satellites from Cape Canaveral
-- <a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/" >🔗</a> **[NASASpaceflight]** Ship 43 set for static fire as Booster 24 preps for KSC
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Polar Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261206T223051">2026-12-06 22:30:51 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261206T230111">2026-12-06 23:01:11 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
