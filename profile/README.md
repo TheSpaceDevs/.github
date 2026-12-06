@@ -90,6 +90,7 @@ into *a Polar Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/" >🔗</a> **[European Spaceflight]** Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/" >🔗</a> **[NASA]** APOD: 2026 December 6: Parker: Sounds of the Solar Wind
 - <a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO
 - <a href="https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/" >🔗</a> **[European Spaceflight]** ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects
@@ -99,7 +100,6 @@ into *a Polar Orbit
 - <a href="https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/" >🔗</a> **[NASA]** Sols 5091-5096: The Little Camera That Could
 - <a href="https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/" >🔗</a> **[Spaceflight Now]** SpaceX launches Canadian radar-imaging satellites from Cape Canaveral
 - <a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/" >🔗</a> **[NASASpaceflight]** Ship 43 set for static fire as Booster 24 preps for KSC
-- <a href="https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/" >🔗</a> **[NASA]** Artemis III Crew Inspects Orion
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Polar Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261206T060233">2026-12-06 06:02:33 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261206T063626">2026-12-06 06:36:26 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
