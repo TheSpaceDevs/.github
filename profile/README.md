@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/svs/satellites-in-the-thermosphere/" >🔗</a> **[NASA]** Satellites in the Thermosphere
+- <a href="https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/" >🔗</a> **[NASA]** The Ionosphere and Thermosphere Respond to May 2024 Solar Storm
 - <a href="https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/" >🔗</a> **[NASA]** NASA Heliophysics Prize
 - <a href="https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat
 - <a href="https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/" >🔗</a> **[European Spaceflight]** ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/" >🔗</a> **[NASA]** A Greener Anatahan
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 6-12, 2026
 - <a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/" >🔗</a> **[European Spaceflight]** Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/" >🔗</a> **[NASA]** APOD: 2026 December 6: Parker: Sounds of the Solar Wind
-- <a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T173059">2026-12-07 17:30:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T180213">2026-12-07 18:02:13 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
