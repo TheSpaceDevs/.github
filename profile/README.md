@@ -90,6 +90,7 @@ into *a Polar Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/" >🔗</a> **[European Spaceflight]** ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence
 - <a href="https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/" >🔗</a> **[Arstechnica]** SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/" >🔗</a> **[NASA]** APOD: 2026 December 7 – Deep Andromeda
 - <a href="https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/" >🔗</a> **[NASA]** A Greener Anatahan
@@ -99,7 +100,6 @@ into *a Polar Orbit
 - <a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO
 - <a href="https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/" >🔗</a> **[European Spaceflight]** ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects
 - <a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/" >🔗</a> **[NASA]** APOD: 2026 December 5 – MESSENGER’s First Day
-- <a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/" >🔗</a> **[NASASpaceflight]** Blue Origin fires up first New Glenn GS2 on historic B-2 stand
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Polar Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T143102">2026-12-07 14:31:02 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T150117">2026-12-07 15:01:17 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
