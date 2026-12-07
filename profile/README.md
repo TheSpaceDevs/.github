@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/" >🔗</a> **[Spaceflight Now]** First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos
 - <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" >🔗</a> **[NASA]** NASA Releases First Images From Nancy Grace Roman Space Telescope
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/" >🔗</a> **[NASA]** NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/" >🔗</a> **[NASA]** NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/" >🔗</a> **[NASA]** NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/" >🔗</a> **[NASA]** NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
 - <a href="https://science.nasa.gov/svs/satellites-in-the-thermosphere/" >🔗</a> **[NASA]** Satellites in the Thermosphere
-- <a href="https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/" >🔗</a> **[NASA]** The Ionosphere and Thermosphere Respond to May 2024 Solar Storm
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T223058">2026-12-07 22:30:58 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T230109">2026-12-07 23:01:09 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
