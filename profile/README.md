@@ -90,16 +90,16 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
-- <a href="https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/" >🔗</a> **[NASA]** Webb’s Near-infrared View Highlights Heavyweight Stars
-- <a href="https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/" >🔗</a> **[NASA]** NASA’s Mars Rovers Close Out Year of Records, New Science
-- <a href="https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/" >🔗</a> **[SpaceNews]** Craft Prospect builds the foundations of Smart, Secure, Space
-- <a href="https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/" >🔗</a> **[European Spaceflight]** ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/" >🔗</a> **[NASA]** APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope
-- <a href="https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/" >🔗</a> **[NASA]** Flooding Along the Saint Johns River
-- <a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/" >🔗</a> **[NASASpaceflight]** NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope
-- <a href="https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/" >🔗</a> **[SpacePolicyOnline.com]** NASA Rejoices in First Images from Roman Space Telescope
-- <a href="https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope First Images Revealed
-- <a href="https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/" >🔗</a> **[Spaceflight Now]** First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos
+- <a href="https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/" >🔗</a> **[NASA]** NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
+- <a href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" >🔗</a> **[NASA]** NASA’s IMAP Reveals New Structures at Solar System’s Edge
+- <a href="https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/" >🔗</a> **[NASA]** NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region
+- <a href="https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/" >🔗</a> **[NASA]** Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia
+- <a href="https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/" >🔗</a> **[NASA]** Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch
+- <a href="https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/" >🔗</a> **[NASA]** Technicians Prepare Electra-Lite Radio for NASA’s Perseverance
+- <a href="https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/" >🔗</a> **[NASA]** Perseverance Captures a Record-Breaking Drive
+- <a href="https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/" >🔗</a> **[NASA]** Curiosity’s Close-Up of the ‘Nazca’ Drill Hole
+- <a href="https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/" >🔗</a> **[NASA]** Curiosity’s Close-up of Crystal Forms on ‘Nazca’
+- <a href="https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/" >🔗</a> **[NASA]** Curiosity’s Panorama of ‘Mishe Mokwa’ Butte
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T183147">2026-12-08 18:31:47 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T190059">2026-12-08 19:00:59 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
