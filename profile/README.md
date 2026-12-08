@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/" >🔗</a> **[SpacePolicyOnline.com]** NASA Rejoices in First Images from Roman Space Telescope
+- <a href="https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope First Images Revealed
 - <a href="https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/" >🔗</a> **[Spaceflight Now]** First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos
 - <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" >🔗</a> **[NASA]** NASA Releases First Images From Nancy Grace Roman Space Telescope
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/" >🔗</a> **[NASA]** NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/" >🔗</a> **[NASA]** In Single New Image, NASA’s Roman Captures Galaxy in Flux
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/" >🔗</a> **[NASA]** NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/" >🔗</a> **[NASA]** NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
-- <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/" >🔗</a> **[NASA]** NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
-- <a href="https://science.nasa.gov/svs/satellites-in-the-thermosphere/" >🔗</a> **[NASA]** Satellites in the Thermosphere
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261207T233057">2026-12-07 23:30:57 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T000417">2026-12-08 00:04:17 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
