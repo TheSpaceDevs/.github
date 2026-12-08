@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/" >🔗</a> **[NASA]** NASA’s Mars Rovers Close Out Year of Records, New Science
+- <a href="https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/" >🔗</a> **[SpaceNews]** Craft Prospect builds the foundations of Smart, Secure, Space
 - <a href="https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/" >🔗</a> **[European Spaceflight]** ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/" >🔗</a> **[NASA]** APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope
 - <a href="https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/" >🔗</a> **[NASA]** Flooding Along the Saint Johns River
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope First Images Revealed
 - <a href="https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/" >🔗</a> **[Spaceflight Now]** First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos
 - <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" >🔗</a> **[NASA]** NASA Releases First Images From Nancy Grace Roman Space Telescope
-- <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/" >🔗</a> **[NASA]** NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
-- <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/" >🔗</a> **[NASA]** NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T163100">2026-12-08 16:31:00 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T170132">2026-12-08 17:01:32 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
