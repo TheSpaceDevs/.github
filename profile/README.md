@@ -90,7 +90,9 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/" >🔗</a> **[European Spaceflight]** ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/" >🔗</a> **[NASA]** APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope
+- <a href="https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/" >🔗</a> **[NASA]** Flooding Along the Saint Johns River
 - <a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/" >🔗</a> **[NASASpaceflight]** NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope
 - <a href="https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/" >🔗</a> **[SpacePolicyOnline.com]** NASA Rejoices in First Images from Roman Space Telescope
 - <a href="https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope First Images Revealed
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" >🔗</a> **[NASA]** NASA Releases First Images From Nancy Grace Roman Space Telescope
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/" >🔗</a> **[NASA]** NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
 - <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/" >🔗</a> **[NASA]** NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
-- <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/" >🔗</a> **[NASA]** NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
-- <a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/" >🔗</a> **[NASA]** In Single New Image, NASA’s Roman Captures Galaxy in Flux
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T153054">2026-12-08 15:30:54 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T160122">2026-12-08 16:01:22 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
