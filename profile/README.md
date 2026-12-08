@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/" >🔗</a> **[NASA]** NASA Selects First Vendors for Space Weather Constellation
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled
 - <a href="https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/" >🔗</a> **[NASA]** NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
 - <a href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" >🔗</a> **[NASA]** NASA’s IMAP Reveals New Structures at Solar System’s Edge
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/" >🔗</a> **[NASA]** Technicians Prepare Electra-Lite Radio for NASA’s Perseverance
 - <a href="https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/" >🔗</a> **[NASA]** Perseverance Captures a Record-Breaking Drive
 - <a href="https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/" >🔗</a> **[NASA]** Curiosity’s Close-Up of the ‘Nazca’ Drill Hole
-- <a href="https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/" >🔗</a> **[NASA]** Curiosity’s Close-up of Crystal Forms on ‘Nazca’
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T210055">2026-12-08 21:00:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261208T213118">2026-12-08 21:31:18 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
