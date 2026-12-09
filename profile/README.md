@@ -92,6 +92,7 @@ into *an Unknown
 ### Latest News ⌛
 - <a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/" >🔗</a> **[Arstechnica]** The catastrophic New Glenn failure appears to have transformed Blue Origin
 - <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/" >🔗</a> **[NASA]** NASA Invites Media to Artemis III Short Stack Tanking Test
+- <a href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" >🔗</a> **[NASA]** NASA’s Chandra Confirms Record-Breaking Black Hole Pair
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/" >🔗</a> **[NASA]** Texas A&M University Opens Space Institute Near NASA Johnson
 - <a href="https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/" >🔗</a> **[SpacePolicyOnline.com]** Senate Releases CR, NDAA, as Deadline Looms
 - <a href="https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/" >🔗</a> **[NASA]** A Colorful View from the International Space Station
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://spacenews.com/finding-the-gaps-in-space-situational-awareness/" >🔗</a> **[SpaceNews]** Finding the gaps in space situational awareness
 - <a href="https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/" >🔗</a> **[NASA]** NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
 - <a href="https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/" >🔗</a> **[NASA]** NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
-- <a href="https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/" >🔗</a> **[NASA]** NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T210116">2026-12-09 21:01:16 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T213108">2026-12-09 21:31:08 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
