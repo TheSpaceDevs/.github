@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/" >🔗</a> **[NASA]** APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets
+- <a href="https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/" >🔗</a> **[NASA]** Hunting for Hidden Fires in the Amazon
 - <a href="https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/" >🔗</a> **[SpacePolicyOnline.com]** House and Senate Committees Release New NASA Authorization Bill
 - <a href="https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/" >🔗</a> **[SpacePolicyOnline.com]** HASC Releases Final FY2027 NDAA
 - <a href="https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/" >🔗</a> **[NASA]** Perseverance Update: When Hearing Hoofbeats, Think… Zebras
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" >🔗</a> **[NASA]** NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat
 - <a href="https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/" >🔗</a> **[NASA]** December 2026 Satellite Puzzler
 - <a href="https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/" >🔗</a> **[NASA]** NASA Selects First Vendors for Space Weather Constellation
-- <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled
-- <a href="https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/" >🔗</a> **[NASA]** NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T060309">2026-12-09 06:03:09 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T064519">2026-12-09 06:45:19 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
