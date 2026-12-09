@@ -90,16 +90,16 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/" >🔗</a> **[NASA]** Texas A&M University Opens Space Institute Near NASA Johnson
+- <a href="https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/" >🔗</a> **[SpacePolicyOnline.com]** Senate Releases CR, NDAA, as Deadline Looms
+- <a href="https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/" >🔗</a> **[NASA]** A Colorful View from the International Space Station
 - <a href="https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/" >🔗</a> **[NASA]** NASA Missions Benefit US Economy with Jobs, New Technologies
 - <a href="https://spacenews.com/finding-the-gaps-in-space-situational-awareness/" >🔗</a> **[SpaceNews]** Finding the gaps in space situational awareness
 - <a href="https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/" >🔗</a> **[NASA]** NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
 - <a href="https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/" >🔗</a> **[NASA]** NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
+- <a href="https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/" >🔗</a> **[NASA]** NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
 - <a href="https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/" >🔗</a> **[NASA]** NASA’s Europa Clipper Captures Crescent Earth
 - <a href="https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/" >🔗</a> **[NASA]** NASA’s Europa Clipper Captures Earth in Infrared During Flyby
-- <a href="https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/" >🔗</a> **[NASA]** NASA’s EXCITE Balloon Mission Ready for Antarctic Flight
-- <a href="https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/" >🔗</a> **[Spaceflight Now]** California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station
-- <a href="https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/" >🔗</a> **[SpaceNews]** AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
-- <a href="https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/" >🔗</a> **[European Spaceflight]** ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T190100">2026-12-09 19:01:00 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T193057">2026-12-09 19:30:57 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
