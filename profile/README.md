@@ -90,16 +90,16 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/" >🔗</a> **[NASA]** NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
+- <a href="https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/" >🔗</a> **[NASA]** NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
+- <a href="https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/" >🔗</a> **[NASA]** NASA’s Europa Clipper Captures Crescent Earth
+- <a href="https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/" >🔗</a> **[NASA]** NASA’s Europa Clipper Captures Earth in Infrared During Flyby
 - <a href="https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/" >🔗</a> **[NASA]** NASA’s EXCITE Balloon Mission Ready for Antarctic Flight
 - <a href="https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/" >🔗</a> **[Spaceflight Now]** California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station
 - <a href="https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/" >🔗</a> **[SpaceNews]** AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
 - <a href="https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/" >🔗</a> **[European Spaceflight]** ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/" >🔗</a> **[NASA]** APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets
 - <a href="https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/" >🔗</a> **[NASA]** Hunting for Hidden Fires in the Amazon
-- <a href="https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/" >🔗</a> **[SpacePolicyOnline.com]** House and Senate Committees Release New NASA Authorization Bill
-- <a href="https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/" >🔗</a> **[SpacePolicyOnline.com]** HASC Releases Final FY2027 NDAA
-- <a href="https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/" >🔗</a> **[NASA]** Perseverance Update: When Hearing Hoofbeats, Think… Zebras
-- <a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** House Appropriators Introduce CR Through March 19, 2027
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T173154">2026-12-09 17:31:54 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T180219">2026-12-09 18:02:19 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
