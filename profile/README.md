@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/" >🔗</a> **[SpacePolicyOnline.com]** HASC Releases Final FY2027 NDAA
+- <a href="https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/" >🔗</a> **[NASA]** Perseverance Update: When Hearing Hoofbeats, Think… Zebras
 - <a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** House Appropriators Introduce CR Through March 19, 2027
 - <a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/" >🔗</a> **[NASASpaceflight]** Aitech and APL join SR-1 Freedom ahead of NASA update
 - <a href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" >🔗</a> **[NASA]** NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled
 - <a href="https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/" >🔗</a> **[NASA]** NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
 - <a href="https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/" >🔗</a> **[NASA]** NASA’s IMAP Reveals New Structures at Solar System’s Edge
-- <a href="https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/" >🔗</a> **[NASA]** NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region
-- <a href="https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/" >🔗</a> **[NASA]** Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T030237">2026-12-09 03:02:37 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T033728">2026-12-09 03:37:28 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
