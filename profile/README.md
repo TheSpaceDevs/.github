@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/" >🔗</a> **[Spaceflight Now]** California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station
+- <a href="https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/" >🔗</a> **[SpaceNews]** AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
 - <a href="https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/" >🔗</a> **[European Spaceflight]** ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/" >🔗</a> **[NASA]** APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets
 - <a href="https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/" >🔗</a> **[NASA]** Hunting for Hidden Fires in the Amazon
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/" >🔗</a> **[NASA]** Perseverance Update: When Hearing Hoofbeats, Think… Zebras
 - <a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** House Appropriators Introduce CR Through March 19, 2027
 - <a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/" >🔗</a> **[NASASpaceflight]** Aitech and APL join SR-1 Freedom ahead of NASA update
-- <a href="https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/" >🔗</a> **[NASA]** NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat
-- <a href="https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/" >🔗</a> **[NASA]** December 2026 Satellite Puzzler
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T133339">2026-12-09 13:33:39 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261209T143334">2026-12-09 14:33:34 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
