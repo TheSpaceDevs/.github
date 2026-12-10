@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office
 - <a href="https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/" >🔗</a> **[NASA]** NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life
 - <a href="https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/" >🔗</a> **[NASA]** NASA Awards Moon Base Transportation Engineering Support Contract
 - <a href="https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/" >🔗</a> **[NASA]** NASA Upgrades Weather Models for Weeks, Months Ahead
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/" >🔗</a> **[NASA]** Texas A&M University Opens Space Institute Near NASA Johnson
 - <a href="https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/" >🔗</a> **[SpacePolicyOnline.com]** Senate Releases CR, NDAA, as Deadline Looms
 - <a href="https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/" >🔗</a> **[NASA]** A Colorful View from the International Space Station
-- <a href="https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/" >🔗</a> **[NASA]** NASA Missions Benefit US Economy with Jobs, New Technologies
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T020259">2026-12-10 02:02:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T023634">2026-12-10 02:36:34 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
