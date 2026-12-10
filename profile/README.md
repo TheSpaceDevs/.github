@@ -90,6 +90,9 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/" >🔗</a> **[European Spaceflight]** ESA to Redesign Space Rider Recovery System Following Failed Drop Test
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/" >🔗</a> **[NASA]** APOD: 2026 December 10 – Toward the Galactic Center Roman
+- <a href="https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/" >🔗</a> **[NASA]** A Wet Turnaround for the Four Corners
 - <a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office
 - <a href="https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/" >🔗</a> **[NASA]** NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life
 - <a href="https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/" >🔗</a> **[NASA]** NASA Awards Moon Base Transportation Engineering Support Contract
@@ -97,9 +100,6 @@ into *an Unknown
 - <a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/" >🔗</a> **[Arstechnica]** The catastrophic New Glenn failure appears to have transformed Blue Origin
 - <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/" >🔗</a> **[NASA]** NASA Invites Media to Artemis III Short Stack Tanking Test
 - <a href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" >🔗</a> **[NASA]** NASA’s Chandra Confirms Record-Breaking Black Hole Pair
-- <a href="https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/" >🔗</a> **[NASA]** Texas A&M University Opens Space Institute Near NASA Johnson
-- <a href="https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/" >🔗</a> **[SpacePolicyOnline.com]** Senate Releases CR, NDAA, as Deadline Looms
-- <a href="https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/" >🔗</a> **[NASA]** A Colorful View from the International Space Station
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T060318">2026-12-10 06:03:18 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T064516">2026-12-10 06:45:16 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
