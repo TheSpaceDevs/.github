@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/" >🔗</a> **[NASA]** NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
+- <a href="https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/" >🔗</a> **[NASA]** Replica Spacesuit at Embassy of Italy
 - <a href="https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/" >🔗</a> **[SpaceNews]** Space Force targets budget and procurement rules in next phase of reforms
 - <a href="https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/" >🔗</a> **[European Spaceflight]** ESA Awards MaiaSpace Launcher Challenge Contract Months After Others
 - <a href="https://spacenews.com/a-new-test-for-space-force-acquisition/" >🔗</a> **[SpaceNews]** A new test for Space Force acquisition
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" >🔗</a> **[ESA]** Arrival: BepiColombo becomes first two-spacecraft mission at Mercury
 - <a href="https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/" >🔗</a> **[European Spaceflight]** ESA to Redesign Space Rider Recovery System Following Failed Drop Test
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/" >🔗</a> **[NASA]** APOD: 2026 December 10 – Toward the Galactic Center Roman
-- <a href="https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/" >🔗</a> **[NASA]** A Wet Turnaround for the Four Corners
-- <a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T160224">2026-12-10 16:02:24 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T163301">2026-12-10 16:33:01 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
