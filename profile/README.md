@@ -92,16 +92,16 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/" >🔗</a> **[NASA]** Jet Engine Interactive Simulator
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/" >🔗</a> **[NASA]** Wind Tunnel Wing Test Interactive
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/" >🔗</a> **[NASA]** Propeller Propulsion
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/" >🔗</a> **[NASA]** General Thrust Equation
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/" >🔗</a> **[NASA]** Turbofan Thrust
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/" >🔗</a> **[NASA]** Turboprop Thrust
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/" >🔗</a> **[NASA]** Types of Gas Turbines
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/" >🔗</a> **[NASA]** Turbojet Engine
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/afterburning-turbojet-engine/" >🔗</a> **[NASA]** Afterburning Turbojet Engine
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-engine/" >🔗</a> **[NASA]** Turbofan Engine
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/" >🔗</a> **[NASA]** Basic Object Motion
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/" >🔗</a> **[NASA]** Motion of Free Falling Object
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/" >🔗</a> **[NASA]** Free Fall without Air Resistance
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/" >🔗</a> **[NASA]** Falling Object with Air Resistance
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/" >🔗</a> **[NASA]** Aircraft Motion – Newton’s first law
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/" >🔗</a> **[NASA]** Aircraft Translations
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/" >🔗</a> **[NASA]** Airplane Parts and Function
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/" >🔗</a> **[NASA]** Fuselage
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/" >🔗</a> **[NASA]** Winglets
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/" >🔗</a> **[NASA]** Ailerons
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T170122">2026-12-11 17:01:22 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T173125">2026-12-11 17:31:25 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
