@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/" >🔗</a> **[Spaceflight Now]** Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket
+- <a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/" >🔗</a> **[NASASpaceflight]** Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal
 - <a href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" >🔗</a> **[NASA]** More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
 - <a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/" >🔗</a> **[NASA]** NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
 - <a href="https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/" >🔗</a> **[NASA]** Replica Spacesuit at Embassy of Italy
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://spacenews.com/a-new-test-for-space-force-acquisition/" >🔗</a> **[SpaceNews]** A new test for Space Force acquisition
 - <a href="https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/" >🔗</a> **[Arstechnica]** Two years after a near-death experience, Relativity Space is roaring back to life
 - <a href="https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/" >🔗</a> **[NASA]** NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
-- <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" >🔗</a> **[ESA]** Arrival: BepiColombo becomes first two-spacecraft mission at Mercury
-- <a href="https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/" >🔗</a> **[European Spaceflight]** ESA to Redesign Space Rider Recovery System Following Failed Drop Test
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T020246">2026-12-11 02:02:46 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T023715">2026-12-11 02:37:15 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
