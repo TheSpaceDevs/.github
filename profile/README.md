@@ -92,6 +92,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/" >🔗</a> **[NASA]** Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot
 - <a href="https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/" >🔗</a> **[Arstechnica]** Voyager 1 stopped communicating, so NASA tried turning it off and on again
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/" >🔗</a> **[NASA]** Historical Wind Tunnel Gallery
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/" >🔗</a> **[NASA]** Basic Object Motion
@@ -101,7 +102,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/" >🔗</a> **[NASA]** Aircraft Motion – Newton’s first law
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/" >🔗</a> **[NASA]** Aircraft Translations
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/" >🔗</a> **[NASA]** Airplane Parts and Function
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/" >🔗</a> **[NASA]** Fuselage
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T213121">2026-12-11 21:31:21 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T220146">2026-12-11 22:01:46 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
