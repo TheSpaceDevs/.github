@@ -90,16 +90,16 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
-- <a href="https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/" >🔗</a> **[European Spaceflight]** Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/" >🔗</a> **[NASA]** APOD: 2026 December 11 – Galaxies in the Furnace
-- <a href="https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/" >🔗</a> **[NASA]** Twin Cyclones, Opposite Spin
-- <a href="https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/" >🔗</a> **[Spaceflight Now]** Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket
-- <a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/" >🔗</a> **[NASASpaceflight]** Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal
-- <a href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" >🔗</a> **[NASA]** More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
-- <a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/" >🔗</a> **[NASA]** NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
-- <a href="https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/" >🔗</a> **[NASA]** Replica Spacesuit at Embassy of Italy
-- <a href="https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/" >🔗</a> **[SpaceNews]** Space Force targets budget and procurement rules in next phase of reforms
-- <a href="https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/" >🔗</a> **[European Spaceflight]** ESA Awards MaiaSpace Launcher Challenge Contract Months After Others
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/simplified-aircraft/" >🔗</a> **[NASA]** Simplified Aircraft Motion
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equations-of-motion/" >🔗</a> **[NASA]** Equations of Motion
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/banking-turns/" >🔗</a> **[NASA]** Banking Turns
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/side-force/" >🔗</a> **[NASA]** Object Motion Due to a Side Force
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/properties-of-air/" >🔗</a> **[NASA]** Properties of Air
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-pressure/" >🔗</a> **[NASA]** Gas Pressure
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-temperature/" >🔗</a> **[NASA]** Gas Temperature
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equation-of-state-ideal-gas/" >🔗</a> **[NASA]** Equation of State (Ideal Gas)
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-heat-cp-cv/" >🔗</a> **[NASA]** Specific Heat – Cp & Cv
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/boyles-law-animated/" >🔗</a> **[NASA]** Boyle’s Law – Animated
 
 
 ### Launch-related News 🚀
@@ -110,7 +110,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T130107">2026-12-11 13:01:07 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T133336">2026-12-11 13:33:36 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
