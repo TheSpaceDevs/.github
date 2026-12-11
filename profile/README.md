@@ -92,16 +92,16 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-volume/" >🔗</a> **[NASA]** Specific Volume
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kinetic-theory-of-gases/" >🔗</a> **[NASA]** Kinetic Theory of Gases
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/enthalpy/" >🔗</a> **[NASA]** Enthalpy
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/isentropic-compression/" >🔗</a> **[NASA]** Isentropic Compression
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/reynolds-number-interactive/" >🔗</a> **[NASA]** Reynolds Number Interactive Simulator
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-rate/" >🔗</a> **[NASA]** Mass Flow Rate
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/streamlines/" >🔗</a> **[NASA]** Definition of Streamlines
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-sites/" >🔗</a> **[NASA]** Online Wind Tunnel Sites
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/" >🔗</a> **[NASA]** Whirling Arms & the First Wind Tunnels
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/" >🔗</a> **[NASA]** Wind Tunnels
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/" >🔗</a> **[NASA]** Doppler Effect
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/" >🔗</a> **[NASA]** Inlets
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/" >🔗</a> **[NASA]** Supersonic Nozzle
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-nozzle-interactive/" >🔗</a> **[NASA]** Aircraft Nozzle Interactive
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/" >🔗</a> **[NASA]** Sound Waves Interactive
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/" >🔗</a> **[NASA]** Low Subsonic
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/" >🔗</a> **[NASA]** Transonic
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/" >🔗</a> **[NASA]** Low Supersonic
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/" >🔗</a> **[NASA]** High Supersonic
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/" >🔗</a> **[NASA]** Hypersonic Cruise
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T150117">2026-12-11 15:01:17 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T153244">2026-12-11 15:32:44 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
