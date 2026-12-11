@@ -92,16 +92,16 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/doppler-effect/" >🔗</a> **[NASA]** Doppler Effect
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/" >🔗</a> **[NASA]** Inlets
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/" >🔗</a> **[NASA]** Supersonic Nozzle
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-nozzle-interactive/" >🔗</a> **[NASA]** Aircraft Nozzle Interactive
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/" >🔗</a> **[NASA]** Sound Waves Interactive
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/" >🔗</a> **[NASA]** Low Subsonic
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/" >🔗</a> **[NASA]** Transonic
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/" >🔗</a> **[NASA]** Low Supersonic
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/" >🔗</a> **[NASA]** High Supersonic
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/" >🔗</a> **[NASA]** Hypersonic Cruise
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/" >🔗</a> **[NASA]** Jet Engine Interactive Simulator
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/" >🔗</a> **[NASA]** Wind Tunnel Wing Test Interactive
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/" >🔗</a> **[NASA]** Propeller Propulsion
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/" >🔗</a> **[NASA]** General Thrust Equation
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/" >🔗</a> **[NASA]** Turbofan Thrust
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/" >🔗</a> **[NASA]** Turboprop Thrust
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/" >🔗</a> **[NASA]** Types of Gas Turbines
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/" >🔗</a> **[NASA]** Turbojet Engine
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/afterburning-turbojet-engine/" >🔗</a> **[NASA]** Afterburning Turbojet Engine
+- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-engine/" >🔗</a> **[NASA]** Turbofan Engine
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T160138">2026-12-11 16:01:38 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T163447">2026-12-11 16:34:47 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
