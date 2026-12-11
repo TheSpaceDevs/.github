@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/" >🔗</a> **[NASA]** More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
 - <a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/" >🔗</a> **[NASA]** NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
 - <a href="https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/" >🔗</a> **[NASA]** Replica Spacesuit at Embassy of Italy
 - <a href="https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/" >🔗</a> **[SpaceNews]** Space Force targets budget and procurement rules in next phase of reforms
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/" >🔗</a> **[NASA]** NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
 - <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury" >🔗</a> **[ESA]** Arrival: BepiColombo becomes first two-spacecraft mission at Mercury
 - <a href="https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/" >🔗</a> **[European Spaceflight]** ESA to Redesign Space Rider Recovery System Following Failed Drop Test
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/" >🔗</a> **[NASA]** APOD: 2026 December 10 – Toward the Galactic Center Roman
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261210T233120">2026-12-10 23:31:20 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261211T000519">2026-12-11 00:05:19 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
