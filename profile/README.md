@@ -92,6 +92,8 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/" >🔗</a> **[European Spaceflight]** ESA Confirms First Themis Flight Test Will Not Take Place in 2026
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" >🔗</a> **[NASA]** APOD: 2026 December 12 – Phaethon’s Brood
 - <a href="https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** Shutdown Averted as Senate Approves CR Through March 19, 2027
 - <a href="https://spacenews.com/what-comes-next-for-the-space-development-agency/" >🔗</a> **[SpaceNews]** What comes next for the Space Development Agency
 - <a href="https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/" >🔗</a> **[NASA]** Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot
@@ -100,8 +102,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/" >🔗</a> **[NASA]** Basic Object Motion
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/" >🔗</a> **[NASA]** Motion of Free Falling Object
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/" >🔗</a> **[NASA]** Free Fall without Air Resistance
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/" >🔗</a> **[NASA]** Falling Object with Air Resistance
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/" >🔗</a> **[NASA]** Aircraft Motion – Newton’s first law
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261212T060255">2026-12-12 06:02:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261212T064140">2026-12-12 06:41:40 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
