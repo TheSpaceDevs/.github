@@ -92,6 +92,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/" >🔗</a> **[NASA]** APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
 - <a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/" >🔗</a> **[European Spaceflight]** ESA Confirms First Themis Flight Test Will Not Take Place in 2026
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" >🔗</a> **[NASA]** APOD: 2026 December 12 – Phaethon’s Brood
 - <a href="https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** Shutdown Averted as Senate Approves CR Through March 19, 2027
@@ -101,7 +102,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/" >🔗</a> **[NASA]** Historical Wind Tunnel Gallery
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/" >🔗</a> **[NASA]** Basic Object Motion
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/" >🔗</a> **[NASA]** Motion of Free Falling Object
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/" >🔗</a> **[NASA]** Free Fall without Air Resistance
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261213T053219">2026-12-13 05:32:19 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261213T060259">2026-12-13 06:02:59 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
