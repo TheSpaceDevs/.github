@@ -92,6 +92,8 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
+- <a href="https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/" >🔗</a> **[Spaceflight Now]** Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/" >🔗</a> **[NASA]** APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
 - <a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/" >🔗</a> **[European Spaceflight]** ESA Confirms First Themis Flight Test Will Not Take Place in 2026
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" >🔗</a> **[NASA]** APOD: 2026 December 12 – Phaethon’s Brood
@@ -100,8 +102,6 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
 - <a href="https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/" >🔗</a> **[NASA]** Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot
 - <a href="https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/" >🔗</a> **[Arstechnica]** Voyager 1 stopped communicating, so NASA tried turning it off and on again
 - <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/" >🔗</a> **[NASA]** Historical Wind Tunnel Gallery
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/" >🔗</a> **[NASA]** Basic Object Motion
-- <a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/" >🔗</a> **[NASA]** Motion of Free Falling Object
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261213T130107">2026-12-13 13:01:07 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261213T133151">2026-12-13 13:31:51 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
