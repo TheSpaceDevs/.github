@@ -90,6 +90,7 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments" >🔗</a> **[ESA]** How did a secret dust help blindly test BepiColombo’s instruments?
 - <a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" >🔗</a> **[European Spaceflight]** Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat
 - <a href="https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/" >🔗</a> **[European Spaceflight]** EU Preparing to Award Arianespace 22-Launch Contract for IRIS2
 - <a href="https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 14 – Wings of the Seagull Nebula
@@ -99,7 +100,6 @@ into *a Suborbital
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 13-19, 2026
 - <a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/" >🔗</a> **[NASA]** Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
 - <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
-- <a href="https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/" >🔗</a> **[Spaceflight Now]** Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T140127">2026-12-14 14:01:27 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T143545">2026-12-14 14:35:45 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
