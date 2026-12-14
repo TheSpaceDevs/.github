@@ -19,29 +19,27 @@ for free.
 ### Next Launch ⌛
 The next space launch, retrieved from our
 <a href="https://thespacedevs.com/llapi">Launch Library 2 API</a>, is
-**Electron | BlackSky Gen-3 6**. It is scheduled to be launched by *Rocket Lab*
+**HASTE | Blizzard**. It is scheduled to be launched by *Rocket Lab*
 <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" />
-from *<a href="None">Unknown Pad</a>, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand*
-<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nz.svg" />
-at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T114500">2026-12-14 11:45:00 UTC</a>.  Until
-then, this pad will have been used for 0
-out of 88 launches from this location. The launch status is currently
+from *<a href="None">Rocket Lab Launch Complex 2 (Launch Area 0 C)</a>, Wallops Flight Facility, Virginia, USA*
+<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" />
+at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T173000">2026-12-15 17:30:00 UTC</a>.  Until
+then, this pad will have been used for 13
+out of 87 launches from this location. The launch status is currently
 *Go* 🟩 . The mission type is
-*Earth Science* and the payload will be injected
-into *a Low Earth Orbit
-(LEO)*.
+*Government/Top Secret* and the payload will be injected
+into *a Suborbital
+(Sub)*.
 <br>
 <blockquote>
-  Note: Payload and customer identities are uncertain.
-
-6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.
+  Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.
 </blockquote>
 
 <p float="left" align="center">
   <a href="https://en.wikipedia.org/wiki/Rocket_Lab_Electron" >
     <img alt="launch-image" width="49%" src="/profile/cache/launch_image.png" />
   </a>
-  <a href="None" >
+  <a href="https://www.google.com/maps?q=37.833262,-75.488235" >
     <img alt="pad-location" width="49%" src="/profile/cache/new_pad_image.png"  />
   </a>
 </p>
@@ -56,6 +54,7 @@ into *a Low Earth Orbit
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261219T163500">2026-12-19 16:35:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-21&location=Vandenberg SFB, CA, USA&dates=20261219T163500Z%2F20261219T203500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-21** from Vandenberg SFB, CA, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T230000">2026-12-20 23:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 8A | SatNet LEO Group TBD?&location=Wenchang Space Launch Site, People&#x27;s Republic of China&dates=20261220T230000Z%2F20261221T020000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 8A | SatNet LEO Group TBD?** from Wenchang Space Launch Site, People's Republic of China.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T201600">2026-12-22 20:16:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-19&location=Vandenberg SFB, CA, USA&dates=20261222T201600Z%2F20261223T001600Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-19** from Vandenberg SFB, CA, USA.
+- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T094400">2026-12-23 09:44:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Vega-C | IRIDE 1&location=Guiana Space Centre, French Guiana&dates=20261223T094400Z%2F20261223T094400Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Vega-C | IRIDE 1** from Guiana Space Centre, French Guiana.
 
 
 ### Launch Statuses 🟩🟨🟧
@@ -91,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" >🔗</a> **[European Spaceflight]** Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat
 - <a href="https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/" >🔗</a> **[European Spaceflight]** EU Preparing to Award Arianespace 22-Launch Contract for IRIS2
 - <a href="https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 14 – Wings of the Seagull Nebula
 - <a href="https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/" >🔗</a> **[NASA]** Record Heat in California’s Coastal Waters
@@ -100,17 +100,15 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/" >🔗</a> **[NASA]** Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
 - <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
 - <a href="https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/" >🔗</a> **[Spaceflight Now]** Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/" >🔗</a> **[NASA]** APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
 
 
 ### Launch-related News 🚀
 
-- <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled
 
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T120254">2026-12-14 12:02:54 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T124013">2026-12-14 12:40:13 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
