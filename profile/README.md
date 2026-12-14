@@ -91,6 +91,7 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 13-19, 2026
 - <a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/" >🔗</a> **[NASA]** Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
 - <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
@@ -100,7 +101,6 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" >🔗</a> **[NASA]** APOD: 2026 December 12 – Phaethon’s Brood
 - <a href="https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** Shutdown Averted as Senate Approves CR Through March 19, 2027
 - <a href="https://spacenews.com/what-comes-next-for-the-space-development-agency/" >🔗</a> **[SpaceNews]** What comes next for the Space Development Agency
-- <a href="https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/" >🔗</a> **[NASA]** Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot
 
 
 ### Launch-related News 🚀
@@ -110,7 +110,7 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T011419">2026-12-14 01:14:19 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T013628">2026-12-14 01:36:28 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
