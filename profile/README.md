@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/" >🔗</a> **[NASA]** NASA Invites Media to Boeing’s Starliner Launch
+- <a href="https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/" >🔗</a> **[Arstechnica]** SpaceX sets next Starship flight for Sunday, with tweaks to catch booster
 - <a href="https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/" >🔗</a> **[Arstechnica]** Two of NASA’s next three private astronaut missions have no ride to space
 - <a href="https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/" >🔗</a> **[NASA]** Cyclones Spinning in Opposite Directions
 - <a href="https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/" >🔗</a> **[Arstechnica]** The Soviet space program was born there—now it's part of NASA's new Moon program
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" >🔗</a> **[European Spaceflight]** Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat
 - <a href="https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/" >🔗</a> **[European Spaceflight]** EU Preparing to Award Arianespace 22-Launch Contract for IRIS2
 - <a href="https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 14 – Wings of the Seagull Nebula
-- <a href="https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/" >🔗</a> **[NASA]** Record Heat in California’s Coastal Waters
-- <a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/" >🔗</a> **[Spaceflight Now]** SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T213103">2026-12-14 21:31:03 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T220217">2026-12-14 22:02:17 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
