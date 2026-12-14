@@ -90,6 +90,8 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/" >🔗</a> **[Arstechnica]** The Soviet space program was born there—now it's part of NASA's new Moon program
+- <a href="https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/" >🔗</a> **[NASA]** NASA Data to Discovery Challenge
 - <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments" >🔗</a> **[ESA]** How did a secret dust help blindly test BepiColombo’s instruments?
 - <a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" >🔗</a> **[European Spaceflight]** Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat
 - <a href="https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/" >🔗</a> **[European Spaceflight]** EU Preparing to Award Arianespace 22-Launch Contract for IRIS2
@@ -98,8 +100,6 @@ into *a Suborbital
 - <a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/" >🔗</a> **[Spaceflight Now]** SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing
 - <a href="https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 13-19, 2026
-- <a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/" >🔗</a> **[NASA]** Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
-- <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T150115">2026-12-14 15:01:15 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T153352">2026-12-14 15:33:52 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
