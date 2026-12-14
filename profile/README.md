@@ -92,6 +92,7 @@ The constellation will eventually consists of 13000 satellites.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/" >🔗</a> **[Spaceflight Now]** SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing
 - <a href="https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 13-19, 2026
 - <a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/" >🔗</a> **[NASA]** Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
@@ -101,7 +102,6 @@ The constellation will eventually consists of 13000 satellites.
 - <a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/" >🔗</a> **[European Spaceflight]** ESA Confirms First Themis Flight Test Will Not Take Place in 2026
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" >🔗</a> **[NASA]** APOD: 2026 December 12 – Phaethon’s Brood
 - <a href="https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** Shutdown Averted as Senate Approves CR Through March 19, 2027
-- <a href="https://spacenews.com/what-comes-next-for-the-space-development-agency/" >🔗</a> **[SpaceNews]** What comes next for the Space Development Agency
 
 
 ### Launch-related News 🚀
@@ -110,7 +110,7 @@ The constellation will eventually consists of 13000 satellites.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T030255">2026-12-14 03:02:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T033948">2026-12-14 03:39:48 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
