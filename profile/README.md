@@ -92,6 +92,9 @@ The constellation will eventually consists of 13000 satellites.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/" >🔗</a> **[European Spaceflight]** EU Preparing to Award Arianespace 22-Launch Contract for IRIS2
+- <a href="https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 14 – Wings of the Seagull Nebula
+- <a href="https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/" >🔗</a> **[NASA]** Record Heat in California’s Coastal Waters
 - <a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/" >🔗</a> **[Spaceflight Now]** SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing
 - <a href="https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 13-19, 2026
@@ -99,9 +102,6 @@ The constellation will eventually consists of 13000 satellites.
 - <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
 - <a href="https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/" >🔗</a> **[Spaceflight Now]** Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/" >🔗</a> **[NASA]** APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
-- <a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/" >🔗</a> **[European Spaceflight]** ESA Confirms First Themis Flight Test Will Not Take Place in 2026
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" >🔗</a> **[NASA]** APOD: 2026 December 12 – Phaethon’s Brood
-- <a href="https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/" >🔗</a> **[SpacePolicyOnline.com]** Shutdown Averted as Senate Approves CR Through March 19, 2027
 
 
 ### Launch-related News 🚀
@@ -110,7 +110,7 @@ The constellation will eventually consists of 13000 satellites.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T060446">2026-12-14 06:04:46 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T065716">2026-12-14 06:57:16 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
