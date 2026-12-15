@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/" >🔗</a> **[NASA]** Great Egret at NASA Kennedy
 - <a href="https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/" >🔗</a> **[SpaceNews]** Protected: The Space Industry’s Next Giant Leap Starts at Purdue
 - <a href="https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/" >🔗</a> **[Arstechnica]** So many satellites, so few rockets: 6 ideas to fix the launch crisis
 - <a href="https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/" >🔗</a> **[NASA]** Multimedia: NASA Finds New Structures at Solar System’s Edge
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/" >🔗</a> **[NASA]** Many Shades of Lake Magadi
 - <a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/" >🔗</a> **[SpacePolicyOnline.com]** Kazakhstan Joins the Artemis Accords
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" >🔗</a> **[NASASpaceflight]** Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week
-- <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/" >🔗</a> **[NASA]** NASA Invites Media to Boeing’s Starliner Launch
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T170111">2026-12-15 17:01:11 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T173148">2026-12-15 17:31:48 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
