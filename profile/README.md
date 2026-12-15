@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/" >🔗</a> **[NASA]** NASA Sets Coverage for Crew-13 Dragon Space Station Relocation
+- <a href="https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/" >🔗</a> **[European Spaceflight]** Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028
 - <a href="https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/" >🔗</a> **[NASA]** Great Egret at NASA Kennedy
 - <a href="https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/" >🔗</a> **[SpaceNews]** Protected: The Space Industry’s Next Giant Leap Starts at Purdue
 - <a href="https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/" >🔗</a> **[Arstechnica]** So many satellites, so few rockets: 6 ideas to fix the launch crisis
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/" >🔗</a> **[European Spaceflight]** Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/" >🔗</a> **[NASA]** APOD: 2026 December 15 – Filaments on the Rotating Sun
 - <a href="https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/" >🔗</a> **[NASA]** Many Shades of Lake Magadi
-- <a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/" >🔗</a> **[SpacePolicyOnline.com]** Kazakhstan Joins the Artemis Accords
-- <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" >🔗</a> **[NASASpaceflight]** Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T180211">2026-12-15 18:02:11 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T183749">2026-12-15 18:37:49 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
