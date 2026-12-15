@@ -90,6 +90,9 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/" >🔗</a> **[European Spaceflight]** Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/" >🔗</a> **[NASA]** APOD: 2026 December 15 – Filaments on the Rotating Sun
+- <a href="https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/" >🔗</a> **[NASA]** Many Shades of Lake Magadi
 - <a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/" >🔗</a> **[SpacePolicyOnline.com]** Kazakhstan Joins the Artemis Accords
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" >🔗</a> **[NASASpaceflight]** Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week
 - <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/" >🔗</a> **[NASA]** NASA Invites Media to Boeing’s Starliner Launch
@@ -97,9 +100,6 @@ into *an Unknown
 - <a href="https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/" >🔗</a> **[Arstechnica]** Two of NASA’s next three private astronaut missions have no ride to space
 - <a href="https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/" >🔗</a> **[NASA]** Cyclones Spinning in Opposite Directions
 - <a href="https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/" >🔗</a> **[Arstechnica]** The Soviet space program was born there—now it's part of NASA's new Moon program
-- <a href="https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/" >🔗</a> **[NASA]** NASA Data to Discovery Challenge
-- <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments" >🔗</a> **[ESA]** How did a secret dust help blindly test BepiColombo’s instruments?
-- <a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" >🔗</a> **[European Spaceflight]** Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T060301">2026-12-15 06:03:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T064543">2026-12-15 06:45:43 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
