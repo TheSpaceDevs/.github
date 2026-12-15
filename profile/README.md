@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/" >🔗</a> **[SpacePolicyOnline.com]** Kazakhstan Joins the Artemis Accords
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" >🔗</a> **[NASASpaceflight]** Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week
 - <a href="https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/" >🔗</a> **[NASA]** NASA Invites Media to Boeing’s Starliner Launch
 - <a href="https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/" >🔗</a> **[Arstechnica]** SpaceX sets next Starship flight for Sunday, with tweaks to catch booster
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/" >🔗</a> **[NASA]** NASA Data to Discovery Challenge
 - <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments" >🔗</a> **[ESA]** How did a secret dust help blindly test BepiColombo’s instruments?
 - <a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" >🔗</a> **[European Spaceflight]** Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat
-- <a href="https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/" >🔗</a> **[European Spaceflight]** EU Preparing to Award Arianespace 22-Launch Contract for IRIS2
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261214T233159">2026-12-14 23:31:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261215T000509">2026-12-15 00:05:09 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
