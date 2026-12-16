@@ -90,6 +90,8 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/" >🔗</a> **[NASA]** Contractor to Civil Servant: NASA Welcomes Micah Jones
+- <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/" >🔗</a> **[NASA]** NASA’s Hubble Catches an Exploding Star
 - <a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/" >🔗</a> **[European Spaceflight]** Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
 - <a href="https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/" >🔗</a> **[NASA]** Aqua Satellite Eyes Punjab Fires
@@ -98,8 +100,6 @@ into *a Suborbital
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/" >🔗</a> **[NASA]** Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
 - <a href="https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/" >🔗</a> **[NASA]** NASA Sets Coverage for Crew-13 Dragon Space Station Relocation
 - <a href="https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/" >🔗</a> **[European Spaceflight]** Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028
-- <a href="https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/" >🔗</a> **[NASA]** Great Egret at NASA Kennedy
-- <a href="https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/" >🔗</a> **[SpaceNews]** Protected: The Space Industry’s Next Giant Leap Starts at Purdue
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T133059">2026-12-16 13:30:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T140146">2026-12-16 14:01:46 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
