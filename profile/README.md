@@ -90,6 +90,8 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/" >🔗</a> **[NASA]** OSIRIS-APEX Sees Earth from a Distance
+- <a href="https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/" >🔗</a> **[NASA]** Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
 - <a href="https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/" >🔗</a> **[SpaceNews]** Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
 - <a href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/" >🔗</a> **[Arstechnica]** Everyone's pivoting to military space—except this deep space startup
 - <a href="https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/" >🔗</a> **[NASA]** Contractor to Civil Servant: NASA Welcomes Micah Jones
@@ -98,8 +100,6 @@ into *a Suborbital
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
 - <a href="https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/" >🔗</a> **[NASA]** Aqua Satellite Eyes Punjab Fires
 - <a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/" >🔗</a> **[SpacePolicyOnline.com]** ESA Makes “Historic Decision” For Future Spaceflight
-- <a href="https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force
-- <a href="https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/" >🔗</a> **[NASA]** Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T163054">2026-12-16 16:30:54 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T170116">2026-12-16 17:01:16 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
