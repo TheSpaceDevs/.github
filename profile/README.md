@@ -90,6 +90,8 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
+- <a href="https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/" >🔗</a> **[NASA]** Aqua Satellite Eyes Punjab Fires
 - <a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/" >🔗</a> **[SpacePolicyOnline.com]** ESA Makes “Historic Decision” For Future Spaceflight
 - <a href="https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/" >🔗</a> **[NASA]** Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
@@ -98,8 +100,6 @@ into *a Suborbital
 - <a href="https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/" >🔗</a> **[NASA]** Great Egret at NASA Kennedy
 - <a href="https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/" >🔗</a> **[SpaceNews]** Protected: The Space Industry’s Next Giant Leap Starts at Purdue
 - <a href="https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/" >🔗</a> **[Arstechnica]** So many satellites, so few rockets: 6 ideas to fix the launch crisis
-- <a href="https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/" >🔗</a> **[NASA]** Multimedia: NASA Finds New Structures at Solar System’s Edge
-- <a href="https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/" >🔗</a> **[NASA]** Hubble Reveals the Darker Side of Star Formation
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T053056">2026-12-16 05:30:56 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T060220">2026-12-16 06:02:20 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
