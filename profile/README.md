@@ -90,6 +90,7 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/" >🔗</a> **[SpaceNews]** Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
 - <a href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/" >🔗</a> **[Arstechnica]** Everyone's pivoting to military space—except this deep space startup
 - <a href="https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/" >🔗</a> **[NASA]** Contractor to Civil Servant: NASA Welcomes Micah Jones
 - <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/" >🔗</a> **[NASA]** NASA’s Hubble Catches an Exploding Star
@@ -99,7 +100,6 @@ into *a Suborbital
 - <a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/" >🔗</a> **[SpacePolicyOnline.com]** ESA Makes “Historic Decision” For Future Spaceflight
 - <a href="https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force
 - <a href="https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/" >🔗</a> **[NASA]** Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
-- <a href="https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/" >🔗</a> **[NASA]** NASA Sets Coverage for Crew-13 Dragon Space Station Relocation
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T153050">2026-12-16 15:30:50 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T160118">2026-12-16 16:01:18 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
