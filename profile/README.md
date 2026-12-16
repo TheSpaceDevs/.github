@@ -92,6 +92,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
 - <a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/" >🔗</a> **[SpaceNews]** MVPCU: The Game-Changing Centralized Power Conditioning Unit
 - <a href="https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/" >🔗</a> **[NASA]** EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
 - <a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/" >🔗</a> **[NASA]** OSIRIS-APEX Sees Earth from a Distance
@@ -101,7 +102,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/" >🔗</a> **[NASA]** Contractor to Civil Servant: NASA Welcomes Micah Jones
 - <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/" >🔗</a> **[NASA]** NASA’s Hubble Catches an Exploding Star
 - <a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/" >🔗</a> **[European Spaceflight]** Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
 
 
 ### Launch-related News 🚀
@@ -112,7 +112,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T213048">2026-12-16 21:30:48 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T220102">2026-12-16 22:01:02 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
