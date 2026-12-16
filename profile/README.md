@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/" >🔗</a> **[NASA]** Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
 - <a href="https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/" >🔗</a> **[NASA]** NASA Sets Coverage for Crew-13 Dragon Space Station Relocation
 - <a href="https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/" >🔗</a> **[European Spaceflight]** Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028
 - <a href="https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/" >🔗</a> **[NASA]** Great Egret at NASA Kennedy
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/" >🔗</a> **[NASA]** Hubble Reveals the Darker Side of Star Formation
 - <a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/" >🔗</a> **[European Spaceflight]** Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/" >🔗</a> **[NASA]** APOD: 2026 December 15 – Filaments on the Rotating Sun
-- <a href="https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/" >🔗</a> **[NASA]** Many Shades of Lake Magadi
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T000342">2026-12-16 00:03:42 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T004401">2026-12-16 00:44:01 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
