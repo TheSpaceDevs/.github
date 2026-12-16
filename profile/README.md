@@ -89,6 +89,7 @@ into *a Suborbital
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/" >🔗</a> **[SpaceNews]** MVPCU: The Game-Changing Centralized Power Conditioning Unit
 - <a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/" >🔗</a> **[NASA]** OSIRIS-APEX Sees Earth from a Distance
 - <a href="https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/" >🔗</a> **[NASA]** Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
 - <a href="https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/" >🔗</a> **[SpaceNews]** Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
@@ -98,7 +99,6 @@ into *a Suborbital
 - <a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/" >🔗</a> **[European Spaceflight]** Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/" >🔗</a> **[NASA]** APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
 - <a href="https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/" >🔗</a> **[NASA]** Aqua Satellite Eyes Punjab Fires
-- <a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/" >🔗</a> **[SpacePolicyOnline.com]** ESA Makes “Historic Decision” For Future Spaceflight
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Suborbital
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T190138">2026-12-16 19:01:38 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261216T193146">2026-12-16 19:31:46 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
