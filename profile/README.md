@@ -90,6 +90,7 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/" >🔗</a> **[SpaceNews]** Using space to fix the weather forecast with Rei Goffer
 - <a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/" >🔗</a> **[NASA]** Northern Coalsack Nebula
 - <a href="https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/" >🔗</a> **[NASA]** NASA Updates Exploration Architecture to Align with Space Policy
 - <a href="https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/" >🔗</a> **[SpaceNews]** Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem
@@ -99,7 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/" >🔗</a> **[NASA]** Terra’s Parting Shot
 - <a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/" >🔗</a> **[NASASpaceflight]** ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware
 - <a href="https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/" >🔗</a> **[NASA]** Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
-- <a href="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
 
 
 ### Launch-related News 🚀
@@ -113,7 +113,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T183113">2026-12-17 18:31:13 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T190050">2026-12-17 19:00:50 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
