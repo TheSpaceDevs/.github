@@ -92,6 +92,8 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/" >🔗</a> **[NASASpaceflight]** ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware
+- <a href="https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/" >🔗</a> **[NASA]** Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
 - <a href="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
 - <a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/" >🔗</a> **[SpaceNews]** MVPCU: The Game-Changing Centralized Power Conditioning Unit
 - <a href="https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/" >🔗</a> **[NASA]** EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
@@ -100,8 +102,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/" >🔗</a> **[SpaceNews]** Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
 - <a href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/" >🔗</a> **[Arstechnica]** Everyone's pivoting to military space—except this deep space startup
 - <a href="https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/" >🔗</a> **[NASA]** Contractor to Civil Servant: NASA Welcomes Micah Jones
-- <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/" >🔗</a> **[NASA]** NASA’s Hubble Catches an Exploding Star
-- <a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/" >🔗</a> **[European Spaceflight]** Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?
 
 
 ### Launch-related News 🚀
@@ -112,7 +112,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T000525">2026-12-17 00:05:25 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T004054">2026-12-17 00:40:54 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
