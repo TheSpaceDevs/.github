@@ -91,6 +91,9 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/" >🔗</a> **[European Spaceflight]** Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/" >🔗</a> **[NASA]** APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
+- <a href="https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/" >🔗</a> **[NASA]** Terra’s Parting Shot
 - <a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/" >🔗</a> **[NASASpaceflight]** ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware
 - <a href="https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/" >🔗</a> **[NASA]** Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
 - <a href="https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/" >🔗</a> **[NASA]** NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
@@ -98,9 +101,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/" >🔗</a> **[NASA]** EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
 - <a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/" >🔗</a> **[NASA]** OSIRIS-APEX Sees Earth from a Distance
 - <a href="https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/" >🔗</a> **[NASA]** Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
-- <a href="https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/" >🔗</a> **[SpaceNews]** Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
-- <a href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/" >🔗</a> **[Arstechnica]** Everyone's pivoting to military space—except this deep space startup
-- <a href="https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/" >🔗</a> **[NASA]** Contractor to Civil Servant: NASA Welcomes Micah Jones
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T053051">2026-12-17 05:30:51 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T060220">2026-12-17 06:02:20 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
