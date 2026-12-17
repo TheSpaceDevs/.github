@@ -90,7 +90,9 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" >🔗</a> **[Spaceflight Now]** Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite
 - <a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/" >🔗</a> **[NASASpaceflight]** Ariane 6 to launch MetOp-SGB1 weather satellite
+- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
 - <a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
 - <a href="https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
 - <a href="https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/" >🔗</a> **[European Spaceflight]** ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace
@@ -98,8 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/" >🔗</a> **[NASA]** Northern Coalsack Nebula
 - <a href="https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/" >🔗</a> **[NASA]** NASA Updates Exploration Architecture to Align with Space Policy
 - <a href="https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/" >🔗</a> **[SpaceNews]** Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem
-- <a href="https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/" >🔗</a> **[SpaceNews]** Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
-- <a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/" >🔗</a> **[European Spaceflight]** Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid
 
 
 ### Launch-related News 🚀
@@ -113,7 +113,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T223101">2026-12-17 22:31:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T230110">2026-12-17 23:01:10 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
