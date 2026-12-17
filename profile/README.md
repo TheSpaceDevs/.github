@@ -90,6 +90,7 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/" >🔗</a> **[SpaceNews]** Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
 - <a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/" >🔗</a> **[European Spaceflight]** Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/" >🔗</a> **[NASA]** APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
 - <a href="https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/" >🔗</a> **[NASA]** Terra’s Parting Shot
@@ -99,7 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/" >🔗</a> **[SpaceNews]** MVPCU: The Game-Changing Centralized Power Conditioning Unit
 - <a href="https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/" >🔗</a> **[NASA]** EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
 - <a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/" >🔗</a> **[NASA]** OSIRIS-APEX Sees Earth from a Distance
-- <a href="https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/" >🔗</a> **[NASA]** Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
 
 
 ### Launch-related News 🚀
@@ -113,7 +113,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T153055">2026-12-17 15:30:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T160203">2026-12-17 16:02:03 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
