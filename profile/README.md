@@ -90,6 +90,9 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
+- <a href="https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
+- <a href="https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/" >🔗</a> **[European Spaceflight]** ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace
 - <a href="https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/" >🔗</a> **[SpaceNews]** Using space to fix the weather forecast with Rei Goffer
 - <a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/" >🔗</a> **[NASA]** Northern Coalsack Nebula
 - <a href="https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/" >🔗</a> **[NASA]** NASA Updates Exploration Architecture to Align with Space Policy
@@ -97,9 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/" >🔗</a> **[SpaceNews]** Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
 - <a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/" >🔗</a> **[European Spaceflight]** Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/" >🔗</a> **[NASA]** APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
-- <a href="https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/" >🔗</a> **[NASA]** Terra’s Parting Shot
-- <a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/" >🔗</a> **[NASASpaceflight]** ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware
-- <a href="https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/" >🔗</a> **[NASA]** Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
 
 
 ### Launch-related News 🚀
@@ -113,7 +113,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T193105">2026-12-17 19:31:05 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T200126">2026-12-17 20:01:26 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
