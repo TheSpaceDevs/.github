@@ -92,6 +92,8 @@ This launch will carry 24 satellites to orbit.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" >🔗</a> **[NASA]** NASA-Supported Mission to Test Cryogenic Propellant Technologies
+- <a href="https://www.nasa.gov/aeronautics/quantum-communications-first/" >🔗</a> **[NASA]** NASA Takes Quantum Communications to Skies
 - <a href="https://www.nasa.gov/image-article/space-station-festivities/" >🔗</a> **[NASA]** Space Station Festivities
 - <a href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" >🔗</a> **[NASA]** NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
 - <a href="https://science.nasa.gov/svs/eic-earth-science-technology-office/" >🔗</a> **[NASA]** EIC: Earth Science Technology Office
@@ -100,8 +102,6 @@ This launch will carry 24 satellites to orbit.
 - <a href="https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/" >🔗</a> **[NASA]** The Ribbon: Structure Free Sail for Solar Polar Observation
 - <a href="https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/" >🔗</a> **[NASA]** Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)
 - <a href="https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/" >🔗</a> **[NASA]** LEAP: Legged Exploration Across the Plume
-- <a href="https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/" >🔗</a> **[NASA]** A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]
-- <a href="https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/" >🔗</a> **[NASA]** Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice
 
 
 ### Launch-related News 🚀
@@ -112,7 +112,7 @@ This launch will carry 24 satellites to orbit.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T193100">2026-12-18 19:31:00 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T203108">2026-12-18 20:31:08 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
