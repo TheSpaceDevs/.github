@@ -90,6 +90,7 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
 - <a href="https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" >🔗</a> **[Spaceflight Now]** Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite
 - <a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/" >🔗</a> **[NASASpaceflight]** Ariane 6 to launch MetOp-SGB1 weather satellite
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
@@ -99,7 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/" >🔗</a> **[SpaceNews]** Using space to fix the weather forecast with Rei Goffer
 - <a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/" >🔗</a> **[NASA]** Northern Coalsack Nebula
 - <a href="https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/" >🔗</a> **[NASA]** NASA Updates Exploration Architecture to Align with Space Policy
-- <a href="https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/" >🔗</a> **[SpaceNews]** Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem
 
 
 ### Launch-related News 🚀
@@ -113,7 +113,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261217T233051">2026-12-17 23:30:51 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T000412">2026-12-18 00:04:12 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
