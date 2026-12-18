@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/" >🔗</a> **[NASA]** Perseverance Update: The Martian Graffiti Artist
 - <a href="https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/" >🔗</a> **[European Spaceflight]** ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/" >🔗</a> **[NASA]** APOD: 2026 December 18 – Candidate GRB Lens Pair
 - <a href="https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/" >🔗</a> **[NASA]** A Gold View of the Blue Planet
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/" >🔗</a> **[NASASpaceflight]** Ariane 6 to launch MetOp-SGB1 weather satellite
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
 - <a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
-- <a href="https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T070134">2026-12-18 07:01:34 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T073213">2026-12-18 07:32:13 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
