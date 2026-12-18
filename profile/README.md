@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/" >🔗</a> **[NASA]** APOD: 2026 December 18 – Candidate GRB Lens Pair
+- <a href="https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/" >🔗</a> **[NASA]** A Gold View of the Blue Planet
 - <a href="https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/" >🔗</a> **[Spaceflight Now]** SpaceX places first Starship booster on Florida launch pad ahead of testing
 - <a href="https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
 - <a href="https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" >🔗</a> **[Spaceflight Now]** Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
 - <a href="https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/" >🔗</a> **[NASASpaceflight]** Terran R hits major testing and Florida pad milestones ahead of 2027 debut
 - <a href="https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/" >🔗</a> **[European Spaceflight]** ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace
-- <a href="https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/" >🔗</a> **[SpaceNews]** Using space to fix the weather forecast with Rei Goffer
-- <a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/" >🔗</a> **[NASA]** Northern Coalsack Nebula
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T053117">2026-12-18 05:31:17 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T060244">2026-12-18 06:02:44 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
