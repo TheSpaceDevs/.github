@@ -90,16 +90,16 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
-- <a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/" >🔗</a> **[NASA]** Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form
-- <a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/" >🔗</a> **[Arstechnica]** Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?
-- <a href="https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/" >🔗</a> **[NASA]** Perseverance Update: The Martian Graffiti Artist
-- <a href="https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/" >🔗</a> **[European Spaceflight]** ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/" >🔗</a> **[NASA]** APOD: 2026 December 18 – Candidate GRB Lens Pair
-- <a href="https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/" >🔗</a> **[NASA]** A Gold View of the Blue Planet
-- <a href="https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/" >🔗</a> **[Spaceflight Now]** SpaceX places first Starship booster on Florida launch pad ahead of testing
-- <a href="https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
-- <a href="https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" >🔗</a> **[Spaceflight Now]** Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite
-- <a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/" >🔗</a> **[NASASpaceflight]** Ariane 6 to launch MetOp-SGB1 weather satellite
+- <a href="https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/" >🔗</a> **[NASA]** NASA Announces New Awards for 11 Innovative Aerospace Concepts
+- <a href="https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/" >🔗</a> **[NASA]** Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
+- <a href="https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/" >🔗</a> **[NASA]** The Ribbon: Structure Free Sail for Solar Polar Observation
+- <a href="https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/" >🔗</a> **[NASA]** Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)
+- <a href="https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/" >🔗</a> **[NASA]** LEAP: Legged Exploration Across the Plume
+- <a href="https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/" >🔗</a> **[NASA]** A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]
+- <a href="https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/" >🔗</a> **[NASA]** Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice
+- <a href="https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/" >🔗</a> **[NASA]** Hybrid Observatory for Earthlike Exoplanets (HOEE)
+- <a href="https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/" >🔗</a> **[NASA]** ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints
+- <a href="https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/" >🔗</a> **[NASA]** MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T153059">2026-12-18 15:30:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T160143">2026-12-18 16:01:43 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
