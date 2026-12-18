@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/" >🔗</a> **[NASA]** Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form
 - <a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/" >🔗</a> **[Arstechnica]** Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?
 - <a href="https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/" >🔗</a> **[NASA]** Perseverance Update: The Martian Graffiti Artist
 - <a href="https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/" >🔗</a> **[European Spaceflight]** ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
 - <a href="https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" >🔗</a> **[Spaceflight Now]** Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite
 - <a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/" >🔗</a> **[NASASpaceflight]** Ariane 6 to launch MetOp-SGB1 weather satellite
-- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T133053">2026-12-18 13:30:53 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T140110">2026-12-18 14:01:10 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
