@@ -48,6 +48,7 @@ This launch will carry 24 satellites to orbit.
 
 ### Within a month's time 📅
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261219T085300">2026-12-19 08:53:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Amazon Leo (LF-04)&location=Cape Canaveral SFS, FL, USA&dates=20261219T085300Z%2F20261219T111800Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Amazon Leo (LF-04)** from Cape Canaveral SFS, FL, USA.
+- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T003600">2026-12-20 00:36:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Ariane 62 | Metop-SG B1&location=Guiana Space Centre, French Guiana&dates=20261220T003600Z%2F20261220T003600Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Ariane 62 | Metop-SG B1** from Guiana Space Centre, French Guiana.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T204500">2026-12-20 20:45:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-21&location=Vandenberg SFB, CA, USA&dates=20261220T204500Z%2F20261221T004500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-21** from Vandenberg SFB, CA, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T210000">2026-12-20 21:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Starship | Starlink Group 31-3 (Starship Flight 16)&location=SpaceX Starbase, TX, USA&dates=20261220T210000Z%2F20261220T221500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Starship | Starlink Group 31-3 (Starship Flight 16)** from SpaceX Starbase, TX, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T003500">2026-12-21 00:35:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 8A | SatNet LEO Group TBD?&location=Wenchang Space Launch Site, People&#x27;s Republic of China&dates=20261221T003500Z%2F20261221T010000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 8A | SatNet LEO Group TBD?** from Wenchang Space Launch Site, People's Republic of China.
@@ -56,7 +57,6 @@ This launch will carry 24 satellites to orbit.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T200200">2026-12-23 20:02:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-19&location=Vandenberg SFB, CA, USA&dates=20261223T200200Z%2F20261224T000200Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-19** from Vandenberg SFB, CA, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T142100">2026-12-24 14:21:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 2C | Unknown Payload&location=Xichang Satellite Launch Center, People&#x27;s Republic of China&dates=20261224T142100Z%2F20261224T144600Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 2C | Unknown Payload** from Xichang Satellite Launch Center, People's Republic of China.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261226T100000">2026-12-26 10:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 4B | Unknown Payload&location=Jiuquan Satellite Launch Center, People&#x27;s Republic of China&dates=20261226T100000Z%2F20261226T130000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 4B | Unknown Payload** from Jiuquan Satellite Launch Center, People's Republic of China.
-- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261227T000000">2026-12-27 00:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Smart Dragon 3 | Unknown Payload&location=Haiyang Oriental Spaceport&dates=20261227T000000Z%2F20261227T040000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Smart Dragon 3 | Unknown Payload** from Haiyang Oriental Spaceport.
 
 
 ### Launch Statuses 🟩🟨🟧
@@ -92,6 +92,8 @@ This launch will carry 24 satellites to orbit.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/" >🔗</a> **[NASA]** Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
+- <a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch Amazon Leo satellites from Florida
 - <a href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" >🔗</a> **[NASA]** NASA-Supported Mission to Test Cryogenic Propellant Technologies
 - <a href="https://www.nasa.gov/aeronautics/quantum-communications-first/" >🔗</a> **[NASA]** NASA Takes Quantum Communications to Skies
 - <a href="https://www.nasa.gov/image-article/space-station-festivities/" >🔗</a> **[NASA]** Space Station Festivities
@@ -100,8 +102,6 @@ This launch will carry 24 satellites to orbit.
 - <a href="https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/" >🔗</a> **[NASA]** NASA Announces New Awards for 11 Innovative Aerospace Concepts
 - <a href="https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/" >🔗</a> **[NASA]** Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
 - <a href="https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/" >🔗</a> **[NASA]** The Ribbon: Structure Free Sail for Solar Polar Observation
-- <a href="https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/" >🔗</a> **[NASA]** Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)
-- <a href="https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/" >🔗</a> **[NASA]** LEAP: Legged Exploration Across the Plume
 
 
 ### Launch-related News 🚀
@@ -112,7 +112,7 @@ This launch will carry 24 satellites to orbit.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T230056">2026-12-18 23:00:56 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261218T233120">2026-12-18 23:31:20 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
