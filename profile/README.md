@@ -92,6 +92,7 @@ This launch will carry 24 satellites to orbit.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/" >🔗</a> **[SpacePolicyOnline.com]** SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT
 - <a href="https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/" >🔗</a> **[NASA]** Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data
 - <a href="https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/" >🔗</a> **[NASA]** Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
 - <a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch Amazon Leo satellites from Florida
@@ -101,7 +102,6 @@ This launch will carry 24 satellites to orbit.
 - <a href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" >🔗</a> **[NASA]** NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
 - <a href="https://science.nasa.gov/svs/eic-earth-science-technology-office/" >🔗</a> **[NASA]** EIC: Earth Science Technology Office
 - <a href="https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/" >🔗</a> **[NASA]** NASA Announces New Awards for 11 Innovative Aerospace Concepts
-- <a href="https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/" >🔗</a> **[NASA]** Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
 
 
 ### Launch-related News 🚀
@@ -112,7 +112,7 @@ This launch will carry 24 satellites to orbit.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261219T043057">2026-12-19 04:30:57 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261219T050127">2026-12-19 05:01:27 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
