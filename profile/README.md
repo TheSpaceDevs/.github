@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 set for launch with double catch attempt at Starbase
 - <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A
 - <a href="https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/" >🔗</a> **[European Spaceflight]** UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/" >🔗</a> **[NASA]** APOD: 2026 December 19 – Pinhole Panorama Solargraph
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch Amazon Leo satellites from Florida
 - <a href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" >🔗</a> **[NASA]** NASA-Supported Mission to Test Cryogenic Propellant Technologies
 - <a href="https://www.nasa.gov/aeronautics/quantum-communications-first/" >🔗</a> **[NASA]** NASA Takes Quantum Communications to Skies
-- <a href="https://www.nasa.gov/image-article/space-station-festivities/" >🔗</a> **[NASA]** Space Station Festivities
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T043049">2026-12-20 04:30:49 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T050059">2026-12-20 05:00:59 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
