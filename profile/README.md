@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/" >🔗</a> **[NASA]** APOD: 2026 December 20 – Solstice: A Year of California Sunsets
 - <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 set for launch with double catch attempt at Starbase
 - <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/" >🔗</a> **[NASA]** Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data
 - <a href="https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/" >🔗</a> **[NASA]** Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
 - <a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX to launch Amazon Leo satellites from Florida
-- <a href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" >🔗</a> **[NASA]** NASA-Supported Mission to Test Cryogenic Propellant Technologies
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T140059">2026-12-20 14:00:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T143154">2026-12-20 14:31:54 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
