@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/" >🔗</a> **[European Spaceflight]** ESA to Launch European Crew Capsule Call as Early as February 2027
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" >🔗</a> **[NASA]** APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
 - <a href="https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/" >🔗</a> **[Spaceflight Now]** Live coverage: Arianespace to launch Metop-SGB1 following ground system issue
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 20-31, 2026
 - <a href="https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A
 - <a href="https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/" >🔗</a> **[European Spaceflight]** UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/" >🔗</a> **[NASA]** APOD: 2026 December 19 – Pinhole Panorama Solargraph
-- <a href="https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/" >🔗</a> **[SpacePolicyOnline.com]** SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT
-- <a href="https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/" >🔗</a> **[NASA]** Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T053104">2026-12-21 05:31:04 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T060349">2026-12-21 06:03:49 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
