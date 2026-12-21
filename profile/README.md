@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/" >🔗</a> **[NASA]** NASA Odyssey’s Final Images of Mars Show Cratered Landscape
 - <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/" >🔗</a> **[NASA]** NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
 - <a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/" >🔗</a> **[European Spaceflight]** ESA to Launch European Crew Capsule Call as Early as February 2027
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" >🔗</a> **[NASA]** APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/" >🔗</a> **[NASA]** APOD: 2026 December 20 – Solstice: A Year of California Sunsets
 - <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 set for launch with double catch attempt at Starbase
 - <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A
-- <a href="https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/" >🔗</a> **[European Spaceflight]** UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T163104">2026-12-21 16:31:04 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T170117">2026-12-21 17:01:17 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
