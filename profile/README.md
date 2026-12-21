@@ -51,7 +51,6 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 </p>
 
 ### Within a month's time 📅
-- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T210000">2026-12-21 21:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Starship | Starlink Group 31-3 (Starship Flight 16)&location=SpaceX Starbase, TX, USA&dates=20261221T210000Z%2F20261221T221500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Starship | Starlink Group 31-3 (Starship Flight 16)** from SpaceX Starbase, TX, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T003600">2026-12-23 00:36:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Ariane 62 | Metop-SG B1&location=Guiana Space Centre, French Guiana&dates=20261223T003600Z%2F20261223T003600Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Ariane 62 | Metop-SG B1** from Guiana Space Centre, French Guiana.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T014500">2026-12-23 01:45:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nz.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Electron | LOX&#x27;d &amp; Loaded (LOXSAT 1)&location=Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand&dates=20261223T014500Z%2F20261223T014500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Electron | LOX'd & Loaded (LOXSAT 1)** from Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T200200">2026-12-23 20:02:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-21&location=Vandenberg SFB, CA, USA&dates=20261223T200200Z%2F20261224T000200Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-21** from Vandenberg SFB, CA, USA.
@@ -96,6 +95,8 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/" >🔗</a> **[NASA]** NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
+- <a href="https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/" >🔗</a> **[NASA]** 2026: The Year of Extraordinary Science – Let’s Take a Look Back
 - <a href="https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/" >🔗</a> **[NASA]** SpaceX Super Heavy Booster Heads to Launch Pad
 - <a href="https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/" >🔗</a> **[Arstechnica]** Private companies will land astronauts on the Moon. But who's calling the shots?
 - <a href="https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/" >🔗</a> **[NASA]** NASA Odyssey’s Final Images of Mars Show Cratered Landscape
@@ -104,8 +105,6 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" >🔗</a> **[NASA]** APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
 - <a href="https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/" >🔗</a> **[Spaceflight Now]** Live coverage: Arianespace to launch Metop-SGB1 following ground system issue
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 20-31, 2026
-- <a href="https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/" >🔗</a> **[NASA]** APOD: 2026 December 20 – Solstice: A Year of California Sunsets
 
 
 ### Launch-related News 🚀
@@ -122,7 +121,7 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T203058">2026-12-21 20:30:58 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T210109">2026-12-21 21:01:09 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
