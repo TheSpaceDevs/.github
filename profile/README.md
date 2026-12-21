@@ -90,6 +90,7 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/" >🔗</a> **[NASA]** NASA Awards Contracts to Expand Moon Base Development
 - <a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/" >🔗</a> **[NASA]** NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
 - <a href="https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Looks Ahead to Moon Base Mission Control
 - <a href="https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/" >🔗</a> **[NASA]** NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
@@ -99,7 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/" >🔗</a> **[NASA]** NASA Odyssey’s Final Images of Mars Show Cratered Landscape
 - <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/" >🔗</a> **[NASA]** NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
 - <a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/" >🔗</a> **[European Spaceflight]** ESA to Launch European Crew Capsule Call as Early as February 2027
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" >🔗</a> **[NASA]** APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
 
 
 ### Launch-related News 🚀
@@ -116,7 +116,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T220107">2026-12-21 22:01:07 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T223057">2026-12-21 22:30:57 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
