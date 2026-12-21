@@ -19,33 +19,27 @@ for free.
 ### Next Launch ⌛
 The next space launch, retrieved from our
 <a href="https://thespacedevs.com/llapi">Launch Library 2 API</a>, is
-**Starship | Starlink Group 31-3 (Starship Flight 16)**. It is scheduled to be launched by *SpaceX*
-<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" />
-from *<a href="https://en.wikipedia.org/wiki/SpaceX_Starbase#Launch_site_(Orbital_Launch_Mount_(Pad_1_and_2))">Orbital Launch Pad 2</a>, SpaceX Starbase, TX, USA*
-<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" />
-at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T210000">2026-12-21 21:00:00 UTC</a>.  Until
-then, this pad will have been used for 4
-out of 24 launches from this location. The launch status is currently
+**Ariane 62 | Metop-SG B1**. It is scheduled to be launched by *Arianespace*
+<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg" />
+from *<a href="https://en.wikipedia.org/wiki/Guiana_Space_Centre">Ariane Launch Area 4</a>, Guiana Space Centre, French Guiana*
+<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/gf.svg" />
+at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T003600">2026-12-23 00:36:00 UTC</a>.  Until
+then, this pad will have been used for 10
+out of 337 launches from this location. The launch status is currently
 *Go* 🟩 . The mission type is
-*Communications* and the payload will be injected
-into *a Low Earth Orbit
-(LEO)*.
+*Earth Science* and the payload will be injected
+into *a Sun-Synchronous Orbit
+(SSO)*.
 <br>
 <blockquote>
-  16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.
-
-The ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.
-
-The booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.
-
-Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.
+  Second of EUMETSAT's second generation of Metop weather satellites.
 </blockquote>
 
 <p float="left" align="center">
-  <a href="https://en.wikipedia.org/wiki/SpaceX_Starship#Block_3" >
+  <a href="https://en.wikipedia.org/wiki/Ariane_6" >
     <img alt="launch-image" width="49%" src="/profile/cache/launch_image.png" />
   </a>
-  <a href="https://www.google.com/maps?q=25.996770,-97.157990" >
+  <a href="https://www.google.com/maps?q=5.256319,-52.786838" >
     <img alt="pad-location" width="49%" src="/profile/cache/new_pad_image.png"  />
   </a>
 </p>
@@ -60,6 +54,7 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261227T000000">2026-12-27 00:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Smart Dragon 3 | Unknown Payload&location=Haiyang Oriental Spaceport&dates=20261227T000000Z%2F20261227T040000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Smart Dragon 3 | Unknown Payload** from Haiyang Oriental Spaceport.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T014800">2026-12-28 01:48:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | USSF-494&location=Vandenberg SFB, CA, USA&dates=20261228T014800Z%2F20261228T054800Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | USSF-494** from Vandenberg SFB, CA, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T200000">2026-12-28 20:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 12 | SatNet LEO Group TBD?&location=Wenchang Space Launch Site, People&#x27;s Republic of China&dates=20261228T200000Z%2F20261228T230000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 12 | SatNet LEO Group TBD?** from Wenchang Space Launch Site, People's Republic of China.
+- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T182100">2026-12-30 18:21:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-19&location=Vandenberg SFB, CA, USA&dates=20261230T182100Z%2F20261230T222100Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-19** from Vandenberg SFB, CA, USA.
 
 
 ### Launch Statuses 🟩🟨🟧
@@ -95,6 +90,8 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/" >🔗</a> **[NASA]** NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
+- <a href="https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Looks Ahead to Moon Base Mission Control
 - <a href="https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/" >🔗</a> **[NASA]** NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
 - <a href="https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/" >🔗</a> **[NASA]** 2026: The Year of Extraordinary Science – Let’s Take a Look Back
 - <a href="https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/" >🔗</a> **[NASA]** SpaceX Super Heavy Booster Heads to Launch Pad
@@ -103,25 +100,23 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
 - <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/" >🔗</a> **[NASA]** NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
 - <a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/" >🔗</a> **[European Spaceflight]** ESA to Launch European Crew Capsule Call as Early as February 2027
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" >🔗</a> **[NASA]** APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
-- <a href="https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/" >🔗</a> **[Spaceflight Now]** Live coverage: Arianespace to launch Metop-SGB1 following ground system issue
-- <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 20-31, 2026
 
 
 ### Launch-related News 🚀
 
-- <a href="https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16
-- <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 set for launch with double catch attempt at Starbase
-- <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A
-- <a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/" >🔗</a> **[Arstechnica]** Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?
+- <a href="https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/" >🔗</a> **[Spaceflight Now]** Live coverage: Arianespace to launch Metop-SGB1 following ground system issue
+- <a href="https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/" >🔗</a> **[Spaceflight Now]** Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite
+- <a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/" >🔗</a> **[NASASpaceflight]** Ariane 6 to launch MetOp-SGB1 weather satellite
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" >🔗</a> **[NASASpaceflight]** Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week
-- <a href="https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/" >🔗</a> **[Arstechnica]** SpaceX sets next Starship flight for Sunday, with tweaks to catch booster
-- <a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/" >🔗</a> **[NASASpaceflight]** Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC
-- <a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/" >🔗</a> **[NASASpaceflight]** Ship 43 set for static fire as Booster 24 preps for KSC
+- <a href="https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite" >🔗</a> **[ESA]** Time to wake up MetOp-SG-B1 weather satellite
+- <a href="https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/" >🔗</a> **[European Spaceflight]** ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue
+- <a href="https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing" >🔗</a> **[ESA]** First MetOp Second Generation-B satellite spreads its wing
+- <a href="https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing" >🔗</a> **[ESA]** First all-new MetOp complete and sibling in testing
 
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T210109">2026-12-21 21:01:09 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T213111">2026-12-21 21:31:11 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
