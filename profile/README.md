@@ -92,6 +92,7 @@ The constellation will eventually consists of 13000 satellites.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/" >🔗</a> **[Spaceflight Now]** Live coverage: Arianespace to launch Metop-SGB1 following ground system issue
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 20-31, 2026
 - <a href="https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/" >🔗</a> **[NASA]** APOD: 2026 December 20 – Solstice: A Year of California Sunsets
@@ -101,7 +102,6 @@ The constellation will eventually consists of 13000 satellites.
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/" >🔗</a> **[NASA]** APOD: 2026 December 19 – Pinhole Panorama Solargraph
 - <a href="https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/" >🔗</a> **[SpacePolicyOnline.com]** SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT
 - <a href="https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/" >🔗</a> **[NASA]** Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data
-- <a href="https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/" >🔗</a> **[NASA]** Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ The constellation will eventually consists of 13000 satellites.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261220T233101">2026-12-20 23:31:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261221T000434">2026-12-21 00:04:34 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
