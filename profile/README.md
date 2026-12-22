@@ -92,6 +92,7 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship
 - <a href="https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/" >🔗</a> **[NASA]** NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
 - <a href="https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/" >🔗</a> **[NASA]** NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
 - <a href="https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/" >🔗</a> **[SpacePolicyOnline.com]** Starship Demonstrates Full Reusability on Flight 16
@@ -101,7 +102,6 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 - <a href="https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/" >🔗</a> **[Arstechnica]** Congress is no longer reaffirming the Space Launch System
 - <a href="https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/" >🔗</a> **[SpaceNews]** Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
 - <a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/" >🔗</a> **[Space Scout]** NASA Reflects on Roman’s First Light
-- <a href="https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/" >🔗</a> **[European Spaceflight]** UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T223101">2026-12-22 22:31:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T230107">2026-12-22 23:01:07 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
