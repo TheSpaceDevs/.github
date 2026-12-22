@@ -90,6 +90,7 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
 - <a href="https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/" >🔗</a> **[SpacePolicyOnline.com]** Starship Flight 16 Lifts Off, Booster Returns for a Catch
 - <a href="https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/" >🔗</a> **[NASA]** NASA Awards Contracts to Expand Moon Base Development
 - <a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/" >🔗</a> **[NASA]** NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
@@ -99,7 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/" >🔗</a> **[NASA]** SpaceX Super Heavy Booster Heads to Launch Pad
 - <a href="https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/" >🔗</a> **[Arstechnica]** Private companies will land astronauts on the Moon. But who's calling the shots?
 - <a href="https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/" >🔗</a> **[NASA]** NASA Odyssey’s Final Images of Mars Show Cratered Landscape
-- <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/" >🔗</a> **[NASA]** NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
 
 
 ### Launch-related News 🚀
@@ -116,7 +116,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T000408">2026-12-22 00:04:08 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T004150">2026-12-22 00:41:50 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
