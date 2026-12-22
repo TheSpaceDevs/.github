@@ -47,8 +47,7 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 </p>
 
 ### Within a month's time 📅
-- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T210000">2026-12-22 21:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ru.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)&location=Plesetsk Cosmodrome, Russian Federation&dates=20261222T210000Z%2F20261223T090000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)** from Plesetsk Cosmodrome, Russian Federation.
-- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T014500">2026-12-23 01:45:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nz.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Electron | LOX&#x27;d &amp; Loaded (LOXSAT 1)&location=Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand&dates=20261223T014500Z%2F20261223T014500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Electron | LOX'd & Loaded (LOXSAT 1)** from Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand.
+- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T044500">2026-12-23 04:45:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nz.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Electron | LOX&#x27;d &amp; Loaded (LOXSAT 1)&location=Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand&dates=20261223T044500Z%2F20261223T044500Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Electron | LOX'd & Loaded (LOXSAT 1)** from Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T200200">2026-12-23 20:02:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-21&location=Vandenberg SFB, CA, USA&dates=20261223T200200Z%2F20261224T000200Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-21** from Vandenberg SFB, CA, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T142100">2026-12-24 14:21:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 2C | Unknown Payload&location=Xichang Satellite Launch Center, People&#x27;s Republic of China&dates=20261224T142100Z%2F20261224T144600Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 2C | Unknown Payload** from Xichang Satellite Launch Center, People's Republic of China.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261226T051500">2026-12-26 05:15:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nz.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Electron | BlackSky Gen-3 7&location=Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand&dates=20261226T051500Z%2F20261226T150000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Electron | BlackSky Gen-3 7** from Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand.
@@ -92,6 +91,7 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/" >🔗</a> **[NASA]** NASA’s Golden Age: Historic 2026, From Moon to Mars
 - <a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/" >🔗</a> **[SpaceNews]** Italian startup Space Industries maps growth plans for new factory
 - <a href="https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/" >🔗</a> **[NASA]** Space Out in the Large Magellanic Cloud
 - <a href="https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/" >🔗</a> **[Arstechnica]** Congress is no longer reaffirming the Space Launch System
@@ -101,7 +101,6 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 - <a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/" >🔗</a> **[NASASpaceflight]** International Space Station down to one coolant loop after failure
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" >🔗</a> **[NASA]** APOD: 2026 December 22 – Stars Dance and Sing with Gaia
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
-- <a href="https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/" >🔗</a> **[SpacePolicyOnline.com]** Starship Flight 16 Lifts Off, Booster Returns for a Catch
 
 
 ### Launch-related News 🚀
@@ -110,7 +109,7 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T203057">2026-12-22 20:30:57 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T210055">2026-12-22 21:00:55 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
