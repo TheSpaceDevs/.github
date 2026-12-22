@@ -19,29 +19,29 @@ for free.
 ### Next Launch ⌛
 The next space launch, retrieved from our
 <a href="https://thespacedevs.com/llapi">Launch Library 2 API</a>, is
-**Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)**. It is scheduled to be launched by *Russian Space Forces*
-<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ru.svg" />
-from *<a href="https://en.wikipedia.org/wiki/Plesetsk_Cosmodrome">Unknown Pad</a>, Plesetsk Cosmodrome, Russian Federation*
-<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ru.svg" />
-at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T210000">2026-12-22 21:00:00 UTC</a>.  Until
-then, this pad will have been used for 0
-out of 1691 launches from this location. The launch status is currently
+**Electron | LOX'd & Loaded (LOXSAT 1)**. It is scheduled to be launched by *Rocket Lab*
+<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" />
+from *<a href="https://en.wikipedia.org/wiki/Rocket_Lab_Launch_Complex_1">Rocket Lab Launch Complex 1B</a>, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand*
+<img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nz.svg" />
+at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T044500">2026-12-23 04:45:00 UTC</a>.  Until
+then, this pad will have been used for 42
+out of 89 launches from this location. The launch status is currently
 *Go* 🟩 . The mission type is
-*Government/Top Secret* and the payload will be injected
-into *an Elliptical Orbit
-(Elliptical)*.
+*Technology* and the payload will be injected
+into *a Low Earth Orbit
+(LEO)*.
 <br>
 <blockquote>
-  Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.
+  LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.
 
-The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.
+The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.
 </blockquote>
 
 <p float="left" align="center">
-  <a href="https://en.wikipedia.org/wiki/Soyuz-2" >
+  <a href="https://en.wikipedia.org/wiki/Rocket_Lab_Electron" >
     <img alt="launch-image" width="49%" src="/profile/cache/launch_image.png" />
   </a>
-  <a href="https://www.google.com/maps?q=62.925556,40.577778" >
+  <a href="https://www.google.com/maps?q=-39.262833,177.864469" >
     <img alt="pad-location" width="49%" src="/profile/cache/new_pad_image.png"  />
   </a>
 </p>
@@ -56,6 +56,7 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T014800">2026-12-28 01:48:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | USSF-494&location=Vandenberg SFB, CA, USA&dates=20261228T014800Z%2F20261228T054800Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | USSF-494** from Vandenberg SFB, CA, USA.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T200000">2026-12-28 20:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/cn.svg" /> 🟨  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Long March 12 | SatNet LEO Group TBD?&location=Wenchang Space Launch Site, People&#x27;s Republic of China&dates=20261228T200000Z%2F20261228T230000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Long March 12 | SatNet LEO Group TBD?** from Wenchang Space Launch Site, People's Republic of China.
 - \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T182100">2026-12-30 18:21:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg" /> 🟩  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Falcon 9 Block 5 | Starlink Group 15-19&location=Vandenberg SFB, CA, USA&dates=20261230T182100Z%2F20261230T222100Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Falcon 9 Block 5 | Starlink Group 15-19** from Vandenberg SFB, CA, USA.
+- \[<a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T000000">2026-12-31 00:00:00 UTC</a>\]  <img width="17" src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg" /> 🟧  <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Vega-C | IRIDE 1&location=Guiana Space Centre, French Guiana&dates=20261231T000000Z%2F20261231T000000Z"><img border="0" width="15" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg"></a> **Vega-C | IRIDE 1** from Guiana Space Centre, French Guiana.
 
 
 ### Launch Statuses 🟩🟨🟧
@@ -91,6 +92,7 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/" >🔗</a> **[SpacePolicyOnline.com]** Starship Demonstrates Full Reusability on Flight 16
 - <a href="https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/" >🔗</a> **[NASA]** NASA’s Golden Age: Historic 2026, From Moon to Mars
 - <a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/" >🔗</a> **[SpaceNews]** Italian startup Space Industries maps growth plans for new factory
 - <a href="https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/" >🔗</a> **[NASA]** Space Out in the Large Magellanic Cloud
@@ -100,16 +102,16 @@ The Tundra or EKS (meaning Unified Space System) series of satellites is the nex
 - <a href="https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/" >🔗</a> **[European Spaceflight]** UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme
 - <a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/" >🔗</a> **[NASASpaceflight]** International Space Station down to one coolant loop after failure
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" >🔗</a> **[NASA]** APOD: 2026 December 22 – Stars Dance and Sing with Gaia
-- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
 
 
 ### Launch-related News 🚀
 
+- <a href="https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/" >🔗</a> **[NASA]** NASA-Supported Mission to Test Cryogenic Propellant Technologies
 
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T210055">2026-12-22 21:00:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T213058">2026-12-22 21:30:58 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
