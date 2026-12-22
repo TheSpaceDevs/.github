@@ -90,6 +90,7 @@ into *a Sun-Synchronous Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/" >🔗</a> **[Space Scout]** NASA Reflects on Roman’s First Light
 - <a href="https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/" >🔗</a> **[European Spaceflight]** UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme
 - <a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/" >🔗</a> **[NASASpaceflight]** International Space Station down to one coolant loop after failure
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/" >🔗</a> **[NASA]** APOD: 2026 December 22 – Stars Dance and Sing with Gaia
@@ -99,7 +100,6 @@ into *a Sun-Synchronous Orbit
 - <a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/" >🔗</a> **[NASA]** NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
 - <a href="https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/" >🔗</a> **[NASA]** NASA Looks Ahead to Moon Base Mission Control
 - <a href="https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/" >🔗</a> **[NASA]** NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
-- <a href="https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/" >🔗</a> **[NASA]** 2026: The Year of Extraordinary Science – Let’s Take a Look Back
 
 
 ### Launch-related News 🚀
@@ -116,7 +116,7 @@ into *a Sun-Synchronous Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T130101">2026-12-22 13:01:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T133100">2026-12-22 13:31:00 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
