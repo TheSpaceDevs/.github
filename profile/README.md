@@ -90,6 +90,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/" >🔗</a> **[NASA]** NASA’s MoonFall Lunar Drones Taking Shape at JPL
 - <a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" >🔗</a> **[NASA]** NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
 - <a href="https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/" >🔗</a> **[NASA]** Christmas in Low Earth Orbit
 - <a href="https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/" >🔗</a> **[Arstechnica]** Starship’s triumph in Texas this week is a victory for NASA, too
@@ -99,7 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/" >🔗</a> **[SpacePolicyOnline.com]** Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week
 - <a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/" >🔗</a> **[Arstechnica]** NASA schedules emergency spacewalks for space station due to thermal issue
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship
-- <a href="https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/" >🔗</a> **[NASA]** NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T170109">2026-12-23 17:01:09 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T173056">2026-12-23 17:30:56 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
