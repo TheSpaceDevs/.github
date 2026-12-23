@@ -90,6 +90,8 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/" >🔗</a> **[European Spaceflight]** PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/" >🔗</a> **[NASA]** APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
 - <a href="https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/" >🔗</a> **[Spaceflight Now]** Double catch: historic milestone for SpaceX’s revolutionary Starship launcher
 - <a href="https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/" >🔗</a> **[SpacePolicyOnline.com]** Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week
 - <a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/" >🔗</a> **[Arstechnica]** NASA schedules emergency spacewalks for space station due to thermal issue
@@ -98,8 +100,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/" >🔗</a> **[NASA]** NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
 - <a href="https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/" >🔗</a> **[SpacePolicyOnline.com]** Starship Demonstrates Full Reusability on Flight 16
 - <a href="https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/" >🔗</a> **[NASA]** NASA’s Golden Age: Historic 2026, From Moon to Mars
-- <a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/" >🔗</a> **[SpaceNews]** Italian startup Space Industries maps growth plans for new factory
-- <a href="https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/" >🔗</a> **[NASA]** Space Out in the Large Magellanic Cloud
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T053107">2026-12-23 05:31:07 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T060247">2026-12-23 06:02:47 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
