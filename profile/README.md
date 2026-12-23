@@ -92,6 +92,9 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/" >🔗</a> **[Spaceflight Now]** Double catch: historic milestone for SpaceX’s revolutionary Starship launcher
+- <a href="https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/" >🔗</a> **[SpacePolicyOnline.com]** Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week
+- <a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/" >🔗</a> **[Arstechnica]** NASA schedules emergency spacewalks for space station due to thermal issue
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/" >🔗</a> **[NASASpaceflight]** Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship
 - <a href="https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/" >🔗</a> **[NASA]** NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
 - <a href="https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/" >🔗</a> **[NASA]** NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
@@ -99,9 +102,6 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 - <a href="https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/" >🔗</a> **[NASA]** NASA’s Golden Age: Historic 2026, From Moon to Mars
 - <a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/" >🔗</a> **[SpaceNews]** Italian startup Space Industries maps growth plans for new factory
 - <a href="https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/" >🔗</a> **[NASA]** Space Out in the Large Magellanic Cloud
-- <a href="https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/" >🔗</a> **[Arstechnica]** Congress is no longer reaffirming the Space Launch System
-- <a href="https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/" >🔗</a> **[SpaceNews]** Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
-- <a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/" >🔗</a> **[Space Scout]** NASA Reflects on Roman’s First Light
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261222T233059">2026-12-22 23:30:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T000358">2026-12-23 00:03:58 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
