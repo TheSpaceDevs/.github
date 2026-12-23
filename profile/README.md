@@ -89,6 +89,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" >🔗</a> **[Arstechnica]** Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine
 - <a href="https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/" >🔗</a> **[Space Scout]** Starship Achieves Primary Goal with First Fully Recovered Flight
 - <a href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/" >🔗</a> **[NASA]** NASA’s MoonFall Lunar Drones Taking Shape at JPL
 - <a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" >🔗</a> **[NASA]** NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
@@ -98,7 +99,6 @@ into *a Low Earth Orbit
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/" >🔗</a> **[NASA]** APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
 - <a href="https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/" >🔗</a> **[Spaceflight Now]** Double catch: historic milestone for SpaceX’s revolutionary Starship launcher
 - <a href="https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/" >🔗</a> **[SpacePolicyOnline.com]** Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week
-- <a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/" >🔗</a> **[Arstechnica]** NASA schedules emergency spacewalks for space station due to thermal issue
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T213052">2026-12-23 21:30:52 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261223T220113">2026-12-23 22:01:13 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
