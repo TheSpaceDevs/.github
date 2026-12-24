@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/" >🔗</a> **[Spaceflight Now]** NASA orders emergency spacewalks to replace space station cooling system pump
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
 - <a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/" >🔗</a> **[NASASpaceflight]** Humanity now has its first Fully Recoverable Rocket
 - <a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" >🔗</a> **[Arstechnica]** Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/" >🔗</a> **[NASA]** Christmas in Low Earth Orbit
 - <a href="https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/" >🔗</a> **[Arstechnica]** Starship’s triumph in Texas this week is a victory for NASA, too
 - <a href="https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/" >🔗</a> **[European Spaceflight]** PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/" >🔗</a> **[NASA]** APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T013104">2026-12-24 01:31:04 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T020214">2026-12-24 02:02:14 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
