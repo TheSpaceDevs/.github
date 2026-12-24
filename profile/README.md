@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/" >🔗</a> **[NASA]** NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
 - <a href="https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/" >🔗</a> **[European Spaceflight]** French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/" >🔗</a> **[NASA]** APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
 - <a href="https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/" >🔗</a> **[Spaceflight Now]** NASA orders emergency spacewalks to replace space station cooling system pump
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/" >🔗</a> **[Space Scout]** Starship Achieves Primary Goal with First Fully Recovered Flight
 - <a href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/" >🔗</a> **[NASA]** NASA’s MoonFall Lunar Drones Taking Shape at JPL
 - <a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" >🔗</a> **[NASA]** NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
-- <a href="https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/" >🔗</a> **[NASA]** Christmas in Low Earth Orbit
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T110058">2026-12-24 11:00:58 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T113140">2026-12-24 11:31:40 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
