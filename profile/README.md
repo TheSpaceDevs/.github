@@ -90,6 +90,8 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/" >🔗</a> **[European Spaceflight]** French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/" >🔗</a> **[NASA]** APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
 - <a href="https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/" >🔗</a> **[Spaceflight Now]** NASA orders emergency spacewalks to replace space station cooling system pump
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
 - <a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/" >🔗</a> **[NASASpaceflight]** Humanity now has its first Fully Recoverable Rocket
@@ -98,8 +100,6 @@ into *an Unknown
 - <a href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/" >🔗</a> **[NASA]** NASA’s MoonFall Lunar Drones Taking Shape at JPL
 - <a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" >🔗</a> **[NASA]** NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
 - <a href="https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/" >🔗</a> **[NASA]** Christmas in Low Earth Orbit
-- <a href="https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/" >🔗</a> **[Arstechnica]** Starship’s triumph in Texas this week is a victory for NASA, too
-- <a href="https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/" >🔗</a> **[European Spaceflight]** PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T053101">2026-12-24 05:31:01 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261224T060231">2026-12-24 06:02:31 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
