@@ -90,6 +90,7 @@ into *an Unknown
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/" >🔗</a> **[NASA]** APOD: 2026 December 26 – Starry Night by Jean-François Millet
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/" >🔗</a> **[NASA]** APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
 - <a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/" >🔗</a> **[NASASpaceflight]** NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration
 - <a href="https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/" >🔗</a> **[Spaceflight Now]** Emergency spacewalk begins to replace failed space station coolant pump
@@ -99,7 +100,6 @@ into *an Unknown
 - <a href="https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/" >🔗</a> **[Spaceflight Now]** NASA orders emergency spacewalks to replace space station cooling system pump
 - <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
 - <a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/" >🔗</a> **[NASASpaceflight]** Humanity now has its first Fully Recoverable Rocket
-- <a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" >🔗</a> **[Arstechnica]** Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *an Unknown
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261226T053055">2026-12-26 05:30:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261226T060220">2026-12-26 06:02:20 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
