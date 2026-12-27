@@ -91,6 +91,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/" >🔗</a> **[NASA]** APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall
 - <a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/" >🔗</a> **[Spaceflight Now]** Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/" >🔗</a> **[NASA]** APOD: 2026 December 26 – Starry Night by Jean-François Millet
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/" >🔗</a> **[NASA]** APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
@@ -100,7 +101,6 @@ into *a Low Earth Orbit
 - <a href="https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/" >🔗</a> **[European Spaceflight]** French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/" >🔗</a> **[NASA]** APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
 - <a href="https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/" >🔗</a> **[Spaceflight Now]** NASA orders emergency spacewalks to replace space station cooling system pump
-- <a href="https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/" >🔗</a> **[NASA]** Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261227T053114">2026-12-27 05:31:14 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261227T060218">2026-12-27 06:02:18 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
