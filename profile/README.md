@@ -87,6 +87,8 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/" >🔗</a> **[Spaceflight Now]** Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair
+- <a href="https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/" >🔗</a> **[Spaceflight Now]** As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 27, 2026-January 3, 2027
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/" >🔗</a> **[NASA]** APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall
 - <a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/" >🔗</a> **[Spaceflight Now]** Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays
@@ -95,8 +97,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/" >🔗</a> **[NASASpaceflight]** NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration
 - <a href="https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/" >🔗</a> **[Spaceflight Now]** Emergency spacewalk begins to replace failed space station coolant pump
 - <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/" >🔗</a> **[NASA]** NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
-- <a href="https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/" >🔗</a> **[European Spaceflight]** French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/" >🔗</a> **[NASA]** APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
 
 
 ### Launch-related News 🚀
@@ -107,7 +107,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261227T210052">2026-12-27 21:00:52 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261227T213055">2026-12-27 21:30:55 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
