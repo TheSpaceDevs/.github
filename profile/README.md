@@ -87,6 +87,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/" >🔗</a> **[European Spaceflight]** Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/" >🔗</a> **[NASA]** APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/" >🔗</a> **[NASA]** Counting Down to 2027: Four
 - <a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/" >🔗</a> **[NASASpaceflight]** SLS Short Stack primed for 39B testing ahead of Artemis III
@@ -96,7 +97,6 @@ into *a Low Earth Orbit
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/" >🔗</a> **[NASA]** APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall
 - <a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/" >🔗</a> **[Spaceflight Now]** Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/" >🔗</a> **[NASA]** APOD: 2026 December 26 – Starry Night by Jean-François Millet
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/" >🔗</a> **[NASA]** APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
 
 
 ### Launch-related News 🚀
@@ -107,7 +107,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T060355">2026-12-28 06:03:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T064647">2026-12-28 06:46:47 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
