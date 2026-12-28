@@ -88,6 +88,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/" >🔗</a> **[NASASpaceflight]** Avio’s Vega C launches all-Italian radar constellation
 - <a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/" >🔗</a> **[NASA]** From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
 - <a href="https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/" >🔗</a> **[NASA]** Webb Telescope Brings Hidden Stars to Light
 - <a href="https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/" >🔗</a> **[European Spaceflight]** Avio Completes Third and Final Vega C Mission of 2026
@@ -97,7 +98,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/" >🔗</a> **[NASASpaceflight]** SLS Short Stack primed for 39B testing ahead of Artemis III
 - <a href="https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/" >🔗</a> **[Spaceflight Now]** Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair
 - <a href="https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/" >🔗</a> **[Spaceflight Now]** As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair
-- <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 27, 2026-January 3, 2027
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T163055">2026-12-28 16:30:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T170105">2026-12-28 17:01:05 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
