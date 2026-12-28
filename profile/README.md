@@ -88,6 +88,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/" >🔗</a> **[NASA]** NASA, Artemis Accords Partners Build Momentum for Lunar Exploration
 - <a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/" >🔗</a> **[NASASpaceflight]** Avio’s Vega C launches all-Italian radar constellation
 - <a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/" >🔗</a> **[NASA]** From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
 - <a href="https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/" >🔗</a> **[NASA]** Webb Telescope Brings Hidden Stars to Light
@@ -97,7 +98,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/" >🔗</a> **[NASA]** Counting Down to 2027: Four
 - <a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/" >🔗</a> **[NASASpaceflight]** SLS Short Stack primed for 39B testing ahead of Artemis III
 - <a href="https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/" >🔗</a> **[Spaceflight Now]** Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair
-- <a href="https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/" >🔗</a> **[Spaceflight Now]** As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T203050">2026-12-28 20:30:50 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T210058">2026-12-28 21:00:58 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
