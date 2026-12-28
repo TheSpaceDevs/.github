@@ -88,6 +88,9 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/" >🔗</a> **[NASA]** From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
+- <a href="https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/" >🔗</a> **[NASA]** Webb Telescope Brings Hidden Stars to Light
+- <a href="https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/" >🔗</a> **[European Spaceflight]** Avio Completes Third and Final Vega C Mission of 2026
 - <a href="https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/" >🔗</a> **[European Spaceflight]** Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/" >🔗</a> **[NASA]** APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/" >🔗</a> **[NASA]** Counting Down to 2027: Four
@@ -95,9 +98,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/" >🔗</a> **[Spaceflight Now]** Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair
 - <a href="https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/" >🔗</a> **[Spaceflight Now]** As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair
 - <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/" >🔗</a> **[SpacePolicyOnline.com]** What’s Happening in Space Policy December 27, 2026-January 3, 2027
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/" >🔗</a> **[NASA]** APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall
-- <a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/" >🔗</a> **[Spaceflight Now]** Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/" >🔗</a> **[NASA]** APOD: 2026 December 26 – Starry Night by Jean-François Millet
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T153053">2026-12-28 15:30:53 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261228T160116">2026-12-28 16:01:16 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
