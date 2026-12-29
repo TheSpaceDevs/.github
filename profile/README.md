@@ -88,6 +88,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/" >🔗</a> **[European Spaceflight]** Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/" >🔗</a> **[NASA]** APOD: 2026 December 29 – The Rings and Moons of Uranus
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/" >🔗</a> **[NASA]** Counting Down to 2027: Three
 - <a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/" >🔗</a> **[NASA]** NASA, Artemis Accords Partners Build Momentum for Lunar Exploration
@@ -97,7 +98,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/" >🔗</a> **[European Spaceflight]** Avio Completes Third and Final Vega C Mission of 2026
 - <a href="https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/" >🔗</a> **[European Spaceflight]** Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/" >🔗</a> **[NASA]** APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
-- <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/" >🔗</a> **[NASA]** Counting Down to 2027: Four
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T073104">2026-12-29 07:31:04 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T080230">2026-12-29 08:02:30 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
