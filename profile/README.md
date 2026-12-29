@@ -89,6 +89,8 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/" >🔗</a> **[Spaceflight Now]** As it happened: Third spacewalk to complete repairs to space station cooling system
+- <a href="https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/" >🔗</a> **[NASA]** NASA Awards Program Analysis, Support Services Contract
 - <a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/" >🔗</a> **[Space Scout]** SLS for Artemis III Heads to Pad for Testing
 - <a href="https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122926/" >🔗</a> **[NASASpaceflight]** Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027
@@ -97,8 +99,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/" >🔗</a> **[NASA]** APOD: 2026 December 29 – The Rings and Moons of Uranus
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/" >🔗</a> **[NASA]** Counting Down to 2027: Three
 - <a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/" >🔗</a> **[NASA]** NASA, Artemis Accords Partners Build Momentum for Lunar Exploration
-- <a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/" >🔗</a> **[NASASpaceflight]** Avio’s Vega C launches all-Italian radar constellation
-- <a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/" >🔗</a> **[NASA]** From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
 
 
 ### Launch-related News 🚀
@@ -107,7 +107,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T213056">2026-12-29 21:30:56 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T220111">2026-12-29 22:01:11 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
