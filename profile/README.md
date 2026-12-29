@@ -88,6 +88,8 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/" >🔗</a> **[NASA]** APOD: 2026 December 29 – The Rings and Moons of Uranus
+- <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/" >🔗</a> **[NASA]** Counting Down to 2027: Three
 - <a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/" >🔗</a> **[NASA]** NASA, Artemis Accords Partners Build Momentum for Lunar Exploration
 - <a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/" >🔗</a> **[NASASpaceflight]** Avio’s Vega C launches all-Italian radar constellation
 - <a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/" >🔗</a> **[NASA]** From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
@@ -96,8 +98,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/" >🔗</a> **[European Spaceflight]** Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/" >🔗</a> **[NASA]** APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/" >🔗</a> **[NASA]** Counting Down to 2027: Four
-- <a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/" >🔗</a> **[NASASpaceflight]** SLS Short Stack primed for 39B testing ahead of Artemis III
-- <a href="https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/" >🔗</a> **[Spaceflight Now]** Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T060235">2026-12-29 06:02:35 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T063831">2026-12-29 06:38:31 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
