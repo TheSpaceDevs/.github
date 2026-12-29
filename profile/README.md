@@ -89,6 +89,8 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/" >🔗</a> **[NASASpaceflight]** SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space
+- <a href="https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/" >🔗</a> **[Spaceflight Now]** Successful spacewalk complete; replacement coolant pump up and running
 - <a href="https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/" >🔗</a> **[Spaceflight Now]** As it happened: Third spacewalk to complete repairs to space station cooling system
 - <a href="https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/" >🔗</a> **[NASA]** NASA Awards Program Analysis, Support Services Contract
 - <a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/" >🔗</a> **[Space Scout]** SLS for Artemis III Heads to Pad for Testing
@@ -97,8 +99,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/" >🔗</a> **[NASA]** Dramatic, Colorful Scene in Orion A
 - <a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/" >🔗</a> **[European Spaceflight]** Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/" >🔗</a> **[NASA]** APOD: 2026 December 29 – The Rings and Moons of Uranus
-- <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/" >🔗</a> **[NASA]** Counting Down to 2027: Three
-- <a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/" >🔗</a> **[NASA]** NASA, Artemis Accords Partners Build Momentum for Lunar Exploration
 
 
 ### Launch-related News 🚀
@@ -107,7 +107,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T223054">2026-12-29 22:30:54 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T230102">2026-12-29 23:01:02 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
