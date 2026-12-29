@@ -88,6 +88,8 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force
+- <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122926/" >🔗</a> **[NASASpaceflight]** Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027
 - <a href="https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/" >🔗</a> **[NASA]** Dramatic, Colorful Scene in Orion A
 - <a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/" >🔗</a> **[European Spaceflight]** Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/" >🔗</a> **[NASA]** APOD: 2026 December 29 – The Rings and Moons of Uranus
@@ -96,8 +98,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/" >🔗</a> **[NASASpaceflight]** Avio’s Vega C launches all-Italian radar constellation
 - <a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/" >🔗</a> **[NASA]** From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
 - <a href="https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/" >🔗</a> **[NASA]** Webb Telescope Brings Hidden Stars to Light
-- <a href="https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/" >🔗</a> **[European Spaceflight]** Avio Completes Third and Final Vega C Mission of 2026
-- <a href="https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/" >🔗</a> **[European Spaceflight]** Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T173052">2026-12-29 17:30:52 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261229T180206">2026-12-29 18:02:06 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
