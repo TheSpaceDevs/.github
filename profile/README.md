@@ -88,6 +88,8 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/" >🔗</a> **[NASA]** APOD: 2026 December 30 – Geminids Above the Road to a New Year
+- <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/" >🔗</a> **[NASA]** Counting Down to 2027: Two
 - <a href="https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/" >🔗</a> **[SpacePolicyOnline.com]** ISS Cooling Loop B Back in Operation
 - <a href="https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/" >🔗</a> **[NASASpaceflight]** SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space
 - <a href="https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/" >🔗</a> **[Spaceflight Now]** Successful spacewalk complete; replacement coolant pump up and running
@@ -96,8 +98,6 @@ into *a Low Earth Orbit
 - <a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/" >🔗</a> **[Space Scout]** SLS for Artemis III Heads to Pad for Testing
 - <a href="https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force
 - <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122926/" >🔗</a> **[NASASpaceflight]** Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027
-- <a href="https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/" >🔗</a> **[NASA]** Dramatic, Colorful Scene in Orion A
-- <a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/" >🔗</a> **[European Spaceflight]** Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility
 
 
 ### Launch-related News 🚀
@@ -106,7 +106,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T053058">2026-12-30 05:30:58 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T060237">2026-12-30 06:02:37 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
