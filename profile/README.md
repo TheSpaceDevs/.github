@@ -91,6 +91,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/" >🔗</a> **[NASA]** NASA’s Artemis III Short Stack Tanking Test Countdown Explained
 - <a href="https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/" >🔗</a> **[NASA]** TB 26-11: Woven Fabric for Use in a High Oxygen Environment
 - <a href="https://www.nasa.gov/image-article/snowy-chicago/" >🔗</a> **[NASA]** Snowy Chicago
 - <a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/" >🔗</a> **[European Spaceflight]** UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted
@@ -100,7 +101,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/" >🔗</a> **[NASASpaceflight]** SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space
 - <a href="https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/" >🔗</a> **[Spaceflight Now]** Successful spacewalk complete; replacement coolant pump up and running
 - <a href="https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/" >🔗</a> **[Spaceflight Now]** As it happened: Third spacewalk to complete repairs to space station cooling system
-- <a href="https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/" >🔗</a> **[NASA]** NASA Awards Program Analysis, Support Services Contract
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T193059">2026-12-30 19:30:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T200105">2026-12-30 20:01:05 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
