@@ -91,6 +91,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/snowy-chicago/" >🔗</a> **[NASA]** Snowy Chicago
 - <a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/" >🔗</a> **[European Spaceflight]** UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/" >🔗</a> **[NASA]** APOD: 2026 December 30 – Geminids Above the Road to a New Year
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/" >🔗</a> **[NASA]** Counting Down to 2027: Two
@@ -100,7 +101,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 - <a href="https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/" >🔗</a> **[Spaceflight Now]** As it happened: Third spacewalk to complete repairs to space station cooling system
 - <a href="https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/" >🔗</a> **[NASA]** NASA Awards Program Analysis, Support Services Contract
 - <a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/" >🔗</a> **[Space Scout]** SLS for Artemis III Heads to Pad for Testing
-- <a href="https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/" >🔗</a> **[Spaceflight Now]** Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force
 
 
 ### Launch-related News 🚀
@@ -109,7 +109,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T163055">2026-12-30 16:30:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261230T170100">2026-12-30 17:01:00 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
