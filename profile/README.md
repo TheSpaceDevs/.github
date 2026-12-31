@@ -89,6 +89,8 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/" >🔗</a> **[NASA]** APOD: 2026 December 31 – A Year of Launches
+- <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/" >🔗</a> **[NASA]** Counting Down to 2027: One
 - <a href="https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/" >🔗</a> **[NASA]** 2026 NASA Engineering & Safety Center Honor Awards
 - <a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/" >🔗</a> **[NASA]** NASA’s Artemis III Short Stack Tanking Test Countdown Explained
 - <a href="https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/" >🔗</a> **[NASA]** TB 26-11: Woven Fabric for Use in a High Oxygen Environment
@@ -97,8 +99,6 @@ into *a Low Earth Orbit
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/" >🔗</a> **[NASA]** APOD: 2026 December 30 – Geminids Above the Road to a New Year
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/" >🔗</a> **[NASA]** Counting Down to 2027: Two
 - <a href="https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/" >🔗</a> **[SpacePolicyOnline.com]** ISS Cooling Loop B Back in Operation
-- <a href="https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/" >🔗</a> **[NASASpaceflight]** SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space
-- <a href="https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/" >🔗</a> **[Spaceflight Now]** Successful spacewalk complete; replacement coolant pump up and running
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T053055">2026-12-31 05:30:55 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T060246">2026-12-31 06:02:46 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
