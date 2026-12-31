@@ -91,6 +91,7 @@ This launch will carry 24 satellites to orbit.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/" >🔗</a> **[NASASpaceflight]** Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December
 - <a href="https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/" >🔗</a> **[SpacePolicyOnline.com]** Trump Signs 2026 NASA Authorization Into Law
 - <a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/" >🔗</a> **[NASA]** What’s Up: January 2027 Skywatching Tips from NASA
 - <a href="https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/" >🔗</a> **[NASA]** Artemis III SLS Short Stack Rolls Out
@@ -100,7 +101,6 @@ This launch will carry 24 satellites to orbit.
 - <a href="https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/" >🔗</a> **[NASA]** 2026 NASA Engineering & Safety Center Honor Awards
 - <a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/" >🔗</a> **[NASA]** NASA’s Artemis III Short Stack Tanking Test Countdown Explained
 - <a href="https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/" >🔗</a> **[NASA]** TB 26-11: Woven Fabric for Use in a High Oxygen Environment
-- <a href="https://www.nasa.gov/image-article/snowy-chicago/" >🔗</a> **[NASA]** Snowy Chicago
 
 
 ### Launch-related News 🚀
@@ -110,7 +110,7 @@ This launch will carry 24 satellites to orbit.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T220100">2026-12-31 22:01:00 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T223101">2026-12-31 22:31:01 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
