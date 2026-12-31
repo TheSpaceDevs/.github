@@ -89,6 +89,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/" >🔗</a> **[European Spaceflight]** Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/" >🔗</a> **[NASA]** APOD: 2026 December 31 – A Year of Launches
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/" >🔗</a> **[NASA]** Counting Down to 2027: One
 - <a href="https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/" >🔗</a> **[NASA]** 2026 NASA Engineering & Safety Center Honor Awards
@@ -98,7 +99,6 @@ into *a Low Earth Orbit
 - <a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/" >🔗</a> **[European Spaceflight]** UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/" >🔗</a> **[NASA]** APOD: 2026 December 30 – Geminids Above the Road to a New Year
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/" >🔗</a> **[NASA]** Counting Down to 2027: Two
-- <a href="https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/" >🔗</a> **[SpacePolicyOnline.com]** ISS Cooling Loop B Back in Operation
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T060246">2026-12-31 06:02:46 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T063935">2026-12-31 06:39:35 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
