@@ -89,6 +89,7 @@ into *a Low Earth Orbit
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/" >🔗</a> **[NASA]** Artemis III SLS Short Stack Rolls Out
 - <a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/" >🔗</a> **[European Spaceflight]** Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/" >🔗</a> **[NASA]** APOD: 2026 December 31 – A Year of Launches
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/" >🔗</a> **[NASA]** Counting Down to 2027: One
@@ -98,7 +99,6 @@ into *a Low Earth Orbit
 - <a href="https://www.nasa.gov/image-article/snowy-chicago/" >🔗</a> **[NASA]** Snowy Chicago
 - <a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/" >🔗</a> **[European Spaceflight]** UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/" >🔗</a> **[NASA]** APOD: 2026 December 30 – Geminids Above the Road to a New Year
-- <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/" >🔗</a> **[NASA]** Counting Down to 2027: Two
 
 
 ### Launch-related News 🚀
@@ -108,7 +108,7 @@ into *a Low Earth Orbit
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T153059">2026-12-31 15:30:59 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20261231T160128">2026-12-31 16:01:28 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
