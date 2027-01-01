@@ -92,6 +92,8 @@ This launch will carry 24 satellites to orbit.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/" >🔗</a> **[NASA]** APOD – 2027 January 1: An Atlas of the Southern Summer Sky
+- <a href="https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/" >🔗</a> **[NASA]** 2027 and Still Counting
 - <a href="https://www.nasa.gov/news-release/nasa/" >🔗</a> **[NASA]** NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
 - <a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/" >🔗</a> **[NASASpaceflight]** Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December
 - <a href="https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/" >🔗</a> **[SpacePolicyOnline.com]** Trump Signs 2026 NASA Authorization Into Law
@@ -100,8 +102,6 @@ This launch will carry 24 satellites to orbit.
 - <a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/" >🔗</a> **[European Spaceflight]** Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through
 - <a href="https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/" >🔗</a> **[NASA]** APOD: 2026 December 31 – A Year of Launches
 - <a href="https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/" >🔗</a> **[NASA]** Counting Down to 2027: One
-- <a href="https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/" >🔗</a> **[NASA]** 2026 NASA Engineering & Safety Center Honor Awards
-- <a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/" >🔗</a> **[NASA]** NASA’s Artemis III Short Stack Tanking Test Countdown Explained
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ This launch will carry 24 satellites to orbit.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20270101T053049">2027-01-01 05:30:49 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20270101T060234">2027-01-01 06:02:34 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
