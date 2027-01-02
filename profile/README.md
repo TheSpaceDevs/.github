@@ -92,6 +92,7 @@ This launch will carry 24 satellites to orbit.
 ## API Showcase - Spaceflight News API 📰
 
 ### Latest News ⌛
+- <a href="https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/" >🔗</a> **[NASA]** APOD: 2027 January 2 – Galaxies in Space
 - <a href="https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/" >🔗</a> **[European Spaceflight]** Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid
 - <a href="https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/" >🔗</a> **[NASA]** APOD – 2027 January 1: An Atlas of the Southern Summer Sky
 - <a href="https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/" >🔗</a> **[NASA]** 2027 and Still Counting
@@ -101,7 +102,6 @@ This launch will carry 24 satellites to orbit.
 - <a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/" >🔗</a> **[NASA]** What’s Up: January 2027 Skywatching Tips from NASA
 - <a href="https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/" >🔗</a> **[NASA]** Artemis III SLS Short Stack Rolls Out
 - <a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/" >🔗</a> **[European Spaceflight]** Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through
-- <a href="https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/" >🔗</a> **[NASA]** APOD: 2026 December 31 – A Year of Launches
 
 
 ### Launch-related News 🚀
@@ -111,7 +111,7 @@ This launch will carry 24 satellites to orbit.
 
 <hr>
   <div align="center">
-  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20270102T053102">2027-01-02 05:31:02 UTC</a>
+  This <code>README.md</code> was last auto generated at <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20270102T060217">2027-01-02 06:02:17 UTC</a>
   <br>
   <!-- <a href="https://medium.com/@g.h.garrett" target="_blank">Learn to add space launches to your profile here!</a> -->
 </div>
